@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gia sư AI | AI Tutor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/chat.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script defer src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</head>
+<body>
+<div class="app chat-app">
+    <aside class="sidebar">
+        <div class="logo">
+            <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+            <span>AI Tutor</span>
+        </div>
+        <p class="menu-label">WORKSPACE</p>
+        <nav class="navigation" aria-label="Điều hướng chính">
+            <a href="{{ url_for('home') }}" class="nav-item" aria-label="Trang chủ">
+                <i class="fa-solid fa-house" aria-hidden="true"></i>
+                <span>Trang chủ</span>
+            </a>
+            <a href="{{ url_for('chat') }}" class="nav-item active" aria-current="page" aria-label="Gia sư AI">
+                <i class="fa-solid fa-comments" aria-hidden="true"></i>
+                <span>Gia sư AI</span>
+            </a>
+        </nav>
+        <div class="sidebar-bottom">
+            <form action="{{ url_for('logout') }}" method="post">
+                <button type="submit" class="nav-item logout-button" aria-label="Đăng xuất">
+                    <i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i>
+                    <span>Đăng xuất</span>
+                </button>
+            </form>
+        </div>
+    </aside>
+    <div class="main">
+        <header class="header">
+            <h1>Gia sư AI</h1>
+            <div class="user">
+                <i class="fa-solid fa-circle-user" aria-hidden="true"></i>
+                <span>{{ user.name or user.email or 'Học sinh' }}</span>
+            </div>
+        </header>
+        <main class="content chat-content">
+            <section class="chat-panel" aria-labelledby="chat-title">
+                <div class="chat-heading">
+                    <i class="fa-solid fa-robot" aria-hidden="true"></i>
+                    <h2 id="chat-title">Gia sư tiếng Anh</h2>
+                </div>
+                <div id="chat-messages" class="chat-messages" role="log" aria-label="Tin nhắn trò chuyện" tabindex="0">
+                    <div class="chat-message">
+                        <strong>Gia sư AI</strong>
+                        <p>Chào bạn! Bạn muốn hỏi về ngữ pháp, sửa một câu tiếng Anh hay luyện hội thoại?</p>
+                    </div>
+                </div>
+                <form id="chat-form" class="chat-form" action="/api/chat" method="post" data-login-url="{{ url_for('login') }}">
+                    <p id="chat-status" role="status"></p>
+                    <p id="chat-error" role="alert"></p>
+                    <label for="chat-input">Tin nhắn</label>
+                    <div class="chat-composer">
+                        <textarea id="chat-input" name="message" rows="2" required
+                                  placeholder="Nhập câu hỏi của bạn…" aria-describedby="chat-hint"></textarea>
+                        <button id="chat-send" type="submit" class="btn btn-blue">Gửi</button>
+                    </div>
+                    <p id="chat-hint">Enter để gửi · Shift + Enter để xuống dòng</p>
+                </form>
+            </section>
+        </main>
+    </div>
+</div>
+</body>
+</html>
