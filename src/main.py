@@ -1,9 +1,8 @@
-
 import sys
 from pathlib import Path
 from openai import OpenAI
 
-sys.stdout.reconfigure(encoding='utf-8')
+sys.stdout.reconfigure(encoding="utf-8")
 
 client = OpenAI(
     base_url="http://localhost:11434/v1",
@@ -12,25 +11,24 @@ client = OpenAI(
 
 MODEL = "qwen3.5:4b"
 
-# Load system prompt
 
-def load_prompt(subject: str) -> str:
+# Load system prompt
+def load_prompt() -> str:
 
     prompt_path = (
         Path(__file__).parent
         / "prompts"
-        / f"{subject}_prompt.txt"
+        / "English_prompt.txt"
     )
 
     with open(prompt_path, "r", encoding="utf-8") as f:
         return f.read()
 
 
-
 # Chat module
-def chat(user_message: str, subject: str) -> str:
+def chat(user_message: str) -> str:
 
-    system_prompt = load_prompt(subject)
+    system_prompt = load_prompt()
 
     response = client.chat.completions.create(
         model=MODEL,
@@ -49,31 +47,16 @@ def chat(user_message: str, subject: str) -> str:
     return response.choices[0].message.content or ""
 
 
+# Kiểm thử trên Terminal
 if __name__ == "__main__":
 
-    print(f"AI Tutor ({MODEL})")
+    print(f"English Grammar Tutor ({MODEL})")
 
     while True:
 
-        print("\n1. Math")
-        print("2. English")
-        print("0. Exit")
-
-        choice = input("Choose subject: ")
-
-        if choice == "0":
-            break
-
-        elif choice == "1":
-            subject = "Math"
-
-        elif choice == "2":
-            subject = "English"
-
-        else:
-            print("Invalid choice!")
-            continue
-
         question = input("\nYou: ")
 
-        print("\nAI Tutor:", chat(question, subject))
+        if question.lower() == "exit":
+            break
+
+        print("\nAI Tutor:", chat(question))

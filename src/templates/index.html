@@ -1,0 +1,393 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI English Tutor Agent</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>AI Tutor</span>
+        </div>
+
+        <p class="menu-label">WORKSPACE</p>
+
+        <nav class="navigation">
+
+            <a href="{{ url_for('home') }}" class="nav-item active">
+    <i class="fa-solid fa-house"></i>
+    <span>Trang chủ</span>
+</a>
+
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-comments"></i>
+                <span>Gia sư AI</span>
+            </a>
+
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-book-open"></i>
+                <span>Luyện tập</span>
+            </a>
+
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-chart-simple"></i>
+                <span>Tiến độ</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-gear"></i>
+                <span>Cài đặt</span>
+            </a>
+
+            <form action="{{ url_for('logout') }}" method="POST">
+
+    <button type="submit" class="nav-item logout-button">
+
+        <i class="fa-solid fa-right-from-bracket"></i>
+
+        <span>Đăng xuất</span>
+
+    </button>
+
+</form>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= MAIN ================= -->
+    <div class="main">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <h2>Trang chủ</h2>
+
+            <div class="header-right">
+
+                <button class="notification" aria-label="Thông báo">
+                    <i class="fa-regular fa-bell"></i>
+                </button>
+
+                <div class="user">
+                    <i class="fa-solid fa-circle-user"></i>
+                    <span>Học sinh</span>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="content">
+
+            <!-- WELCOME BANNER -->
+            <section class="welcome-banner">
+
+                <div class="welcome-text">
+
+                    <p class="subtitle">
+                        AI ENGLISH TUTOR AGENT
+                    </p>
+
+                    <h1>Chào mừng bạn! 👋</h1>
+
+                    <p>
+                        Khám phá phương pháp học tiếng Anh
+                        thông minh và phù hợp với năng lực của bạn.
+                    </p>
+
+                </div>
+
+                <i class="fa-solid fa-graduation-cap banner-icon"></i>
+
+            </section>
+
+
+            <!-- FUNCTIONS -->
+            <section class="functions">
+
+                <h2 class="section-title">
+                    Bắt đầu học tập
+                </h2>
+
+                <div class="function-grid">
+
+                    <!-- GIA SƯ AI -->
+                    <div class="function-card">
+
+                        <div class="card-icon blue">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+
+                        <h3>Gia sư AI</h3>
+
+                        <p>
+                            Giải đáp thắc mắc, phân tích lỗi sai
+                            và giảng giải ngữ pháp từng bước
+                            như một gia sư thực sự.
+                        </p>
+
+                        <a href="#" class="btn btn-blue">
+                            Trò chuyện ngay
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+
+                    <!-- KIỂM TRA HOẶC LUYỆN TẬP -->
+                    <div class="function-card">
+
+                        {% if result %}
+
+                            <!-- ĐÃ KIỂM TRA -->
+                            <div class="card-icon purple">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+
+                            <h3>Luyện tập cá nhân hóa</h3>
+
+                            <p>
+                                Luyện tập ngữ pháp với các bài tập
+                                phù hợp với trình độ {{ result.level }}
+                                của bạn.
+                            </p>
+
+                            <a href="#" class="btn btn-purple">
+                                Bắt đầu học
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        {% else %}
+
+                            <!-- CHƯA KIỂM TRA -->
+                            <div class="card-icon purple">
+                                <i class="fa-solid fa-clipboard-check"></i>
+                            </div>
+
+                            <h3>Kiểm tra đầu vào</h3>
+
+                            <p>
+                                Đánh giá năng lực ngữ pháp
+                                để xác định trình độ học tập
+                                hiện tại của bạn.
+                            </p>
+
+                            <a href="#" class="btn btn-purple">
+                                Bắt đầu kiểm tra
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        {% endif %}
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= STUDENT RESULT ================= -->
+
+            <section class="level-card">
+
+                <div class="section-header">
+
+                    <h3>Kết quả đánh giá năng lực</h3>
+
+                    <i class="fa-solid fa-chart-simple"></i>
+
+                </div>
+
+                <div class="result-grid">
+
+                    <!-- ĐIỂM KIỂM TRA -->
+                    <div class="result-item">
+
+                        <p class="result-label">
+                            Điểm kiểm tra
+                        </p>
+
+                        <h2 class="score-value">
+
+                            {% if result %}
+
+                                {{ "%.2f"|format(result.score)|replace(".", ",") }}/10
+
+                            {% else %}
+
+                                --/10
+
+                            {% endif %}
+
+                        </h2>
+
+                        <small>
+
+                            {% if result %}
+
+                                {{ result.correct }}/{{ result.total }} câu đúng
+
+                            {% else %}
+
+                                Chưa có điểm kiểm tra
+
+                            {% endif %}
+
+                        </small>
+
+                    </div>
+
+
+                    <!-- TRÌNH ĐỘ -->
+                    <div class="result-item">
+
+                        <p class="result-label">
+                            Trình độ hiện tại
+                        </p>
+
+                        <h2 class="level-value">
+
+                            {% if result %}
+
+                                {{ result.level }}
+
+                            {% else %}
+
+                                Chưa đánh giá
+
+                            {% endif %}
+
+                        </h2>
+
+                        <small>
+                            Đánh giá bằng Machine Learning
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CHI TIẾT KẾT QUẢ -->
+
+                {% if result %}
+
+                    <div class="result-details">
+
+                        <h3>Chi tiết kết quả</h3>
+
+                        {% for item in result.breakdown %}
+
+                            <div class="skill-row">
+
+                                <span class="skill-name">
+                                    {{ item.name }}
+                                </span>
+
+                                <progress
+                                    class="skill-progress"
+                                    value="{{ item.correct }}"
+                                    max="{{ item.total }}"
+                                    aria-label="{{ item.name }}">
+                                </progress>
+
+                                <span class="skill-score">
+                                    {{ item.correct }}/{{ item.total }}
+                                </span>
+
+                            </div>
+
+                        {% endfor %}
+
+                    </div>
+
+                {% else %}
+
+                    <p class="result-description">
+                        Hoàn thành bài kiểm tra đầu vào
+                        để xem điểm số và trình độ của bạn.
+                    </p>
+
+                {% endif %}
+
+            </section>
+
+
+            <!-- ================= RECENT ACTIVITIES ================= -->
+
+            <section class="activity-card">
+
+                <h3>Hoạt động gần đây</h3>
+
+                {% if result %}
+
+                    <div class="activity-item">
+
+                        <div class="activity-icon">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+
+                        <div class="activity-info">
+                            <h4>Kiểm tra đầu vào</h4>
+                            <p>Đã hoàn thành bài kiểm tra</p>
+                        </div>
+
+                        <div class="activity-score">
+                            {{ "%.2f"|format(result.score)|replace(".", ",") }}/10
+                        </div>
+
+                    </div>
+
+                {% else %}
+
+                    <div class="empty-state">
+
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+
+                        <p>Chưa có hoạt động học tập.</p>
+
+                        <small>
+                            Hãy bắt đầu hành trình học tập của bạn!
+                        </small>
+
+                    </div>
+
+                {% endif %}
+
+            </section>
+
+        </main>
+
+    </div>
+
+</div>
+
+</body>
+</html>
