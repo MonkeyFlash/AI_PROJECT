@@ -6,7 +6,6 @@
     <title>Kiểm tra đầu vào | AI Tutor</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/placement.css') }}">
-    <script defer src="{{ url_for('static', filename='js/placement.js') }}"></script>
 </head>
 <body>
 <header class="header placement-header">
@@ -21,45 +20,30 @@
 <main class="content placement-content">
     <section class="placement-intro" aria-labelledby="placement-title">
         <h1 id="placement-title">Kiểm tra đầu vào</h1>
-        <p>Đề mẫu về các thì tiếng Anh. Chọn một đáp án cho mỗi câu.</p>
-    </section>
-    <div id="placement-status" class="placement-status" hidden>
-        <p id="placement-progress-label" role="status"></p>
-        <progress id="placement-progress" value="0" max="{{ questions | length }}"
-                  aria-labelledby="placement-progress-label"></progress>
-    </div>
-    <form id="placement-form" class="placement-form" method="post"
-          action="{{ url_for('submit_placement') }}" data-login-url="{{ url_for('login') }}">
-        {% for question in questions %}
-        <fieldset class="placement-question">
-            <legend>Câu {{ loop.index }} <span lang="en">{{ question.text }}</span></legend>
-            <div class="placement-options">
-                {% for option in question.options %}
-                <label class="placement-option">
-                    <input type="radio" name="{{ question.id }}" value="{{ loop.index0 }}" required>
-                    <span lang="en">{{ option }}</span>
-                </label>
-                {% endfor %}
-            </div>
-        </fieldset>
-        {% endfor %}
-        <button type="submit" id="placement-review-button" class="btn btn-purple" hidden>Xem lại câu trả lời</button>
-    </form>
-
-    <section id="placement-review" class="placement-review" aria-labelledby="placement-review-title" hidden>
-        <h2 id="placement-review-title" tabindex="-1">Câu trả lời của bạn</h2>
-        <ol id="placement-answer-list"></ol>
-        <button type="button" id="placement-edit" class="btn btn-purple">Quay lại làm bài</button>
-        <p id="placement-submit-status" class="placement-feedback" role="status"></p>
-        <p id="placement-submit-error" class="placement-feedback placement-error" role="alert"></p>
-        <button type="button" id="placement-submit" class="btn btn-purple">Nộp bài</button>
+        <p>Viết một đoạn tiếng Anh ngắn để trả lời câu hỏi.</p>
     </section>
 
-    <section id="placement-result" class="placement-review" aria-labelledby="placement-result-title" hidden>
-        <h2 id="placement-result-title" tabindex="-1">Kết quả kiểm tra</h2>
-        <p id="placement-score" class="placement-feedback"></p>
-        <ul id="placement-breakdown"></ul>
-        <a href="{{ url_for('placement') }}" class="btn btn-purple">Làm lại</a>
+    <section class="placement-writing" aria-labelledby="placement-prompt-title">
+        <h2 id="placement-prompt-title">Đề bài</h2>
+        <p class="placement-prompt" lang="en">{{ prompt.text }}</p>
+
+        {% if reviewed %}
+        <h2>Bài viết của bạn</h2>
+        <p class="placement-answer" lang="en">{{ answer_text }}</p>
+        <p>Trình độ viết dự đoán: <strong>{{ predicted_level }}</strong></p>
+        <a href="{{ url_for('placement') }}" class="btn btn-purple">Làm bài mới</a>
+        {% else %}
+        <form class="placement-form" method="post" action="{{ url_for('placement') }}">
+            {# Gửi mã đề để Flask tìm lại đúng câu hỏi khi nhận bài. #}
+            <input type="hidden" name="prompt_id" value="{{ prompt.id }}">
+            <label for="answer-text">Câu trả lời của bạn</label>
+            <p id="answer-hint">Viết ít nhất 30 từ. Tối đa 2.000 ký tự.</p>
+            {% if error %}<p class="placement-error" role="alert">{{ error }}</p>{% endif %}
+            <textarea id="answer-text" name="answer_text" rows="8" lang="en"
+                      maxlength="2000" required aria-describedby="answer-hint">{{ answer_text }}</textarea>
+            <button type="submit" class="btn btn-purple">Nộp và chấm bài</button>
+        </form>
+        {% endif %}
     </section>
 </main>
 </body>

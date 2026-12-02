@@ -1,0 +1,14 @@
+[
+    {
+        "id": "daily_routine_v1",
+        "text": "Describe a typical weekday. What do you usually do in the morning and after school or work?"
+    },
+    {
+        "id": "free_time_v1",
+        "text": "Describe an activity you enjoy in your free time. When do you do it, and why do you enjoy it?"
+    },
+    {
+        "id": "favorite_place_v1",
+        "text": "Describe a place you like to visit. What do you usually do there, and why do you like it?"
+    }
+]

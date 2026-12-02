@@ -12,9 +12,12 @@ from flask import (
 )
 
 from database.firebase_config import auth
+from firebase_admin import firestore
+from google.api_core.exceptions import GoogleAPIError
 from firebase_admin.exceptions import FirebaseError
 from datetime import timedelta
 from pathlib import Path
+from placement_model import predict_writing_level
 import time
 
 
@@ -159,6 +162,11 @@ def session_login():
 
 # ================= HOME =================
 
+def placement_result_doc(user):
+    # UID lấy từ phiên Firebase đã xác thực. Mỗi tài khoản có một kết quả mới nhất.
+    return firestore.client().collection("users").document(user["uid"]).collection("placement").document("latest")
+
+
 @app.route("/home")
 def home():
 
@@ -175,14 +183,19 @@ def home():
 
         return response
 
-    # Chưa có kết quả kiểm tra
     result = None
+    result_error = False
+    try:
+        result = placement_result_doc(user).get(retry=None, timeout=5).to_dict()
+    except (GoogleAPIError, FirebaseError):
+        app.logger.exception("Không đọc được kết quả đầu vào")
+        result_error = True
 
     response = make_response(
         render_template(
             "index.html",
             user=user,
-            result=result
+            result=result, result_error=result_error
         )
     )
 
@@ -229,7 +242,7 @@ def submit_placement():
     )
 
 
-@app.get("/placement")
+@app.route("/placement", methods=["GET", "POST"])
 def placement():
     user = get_current_user()
     if not user:
@@ -237,8 +250,53 @@ def placement():
         response.delete_cookie("firebase_session")
         return response
 
-    questions = load_placement_questions()
-    response = make_response(render_template("placement.html", user=user, questions=questions))
+    path = Path(app.root_path) / "data" / "writing_prompts.json"
+    prompts = app.json.loads(path.read_text(encoding="utf-8"))
+    # Dùng cùng một đề cho mọi lượt kiểm tra đầu vào.
+    prompt = next(item for item in prompts if item["id"] == "daily_routine_v1")
+    answer_text = ""
+    error = None
+    reviewed = False
+    predicted_level = None
+    status = 200
+
+    if request.method == "POST":
+        if not same_origin():
+            return "Invalid origin", 403
+
+        if request.form.get("prompt_id") != prompt["id"]:
+            return "Invalid writing prompt", 400
+
+        answer_text = request.form.get("answer_text", "").strip()
+        if len(answer_text) > 2000 or len(answer_text.split()) < 30:
+            error = "Vui lòng viết ít nhất 30 từ và tối đa 2.000 ký tự."
+            status = 400
+        else:
+            # Chỉ gửi bài viết hợp lệ sang mô hình. Giữ lại bài nếu chấm gặp lỗi.
+            try:
+                predicted_level = predict_writing_level(answer_text)
+            except RuntimeError:
+                app.logger.exception("Không thể chấm bài kiểm tra đầu vào")
+                error = "Chưa thể chấm bài lúc này. Bài viết vẫn ở bên dưới để bạn thử lại."
+                status = 503
+            else:
+                reviewed = True
+                try:
+                    placement_result_doc(user).set({
+                        "level": predicted_level,
+                        "updated_at": firestore.SERVER_TIMESTAMP,
+                    }, retry=None, timeout=5)
+                except (GoogleAPIError, FirebaseError):
+                    app.logger.exception("Không lưu được kết quả đầu vào")
+                    reviewed = False
+                    error = f"Trình độ viết dự đoán: {predicted_level}. Chưa lưu được kết quả. Bạn có thể nộp lại."
+                    status = 503
+
+    response = make_response(render_template(
+        "placement.html", user=user, prompt=prompt,
+        answer_text=answer_text, error=error, reviewed=reviewed,
+        predicted_level=predicted_level,
+    ), status)
     response.headers["Cache-Control"] = "no-store"
     return response
 
@@ -251,7 +309,13 @@ def chat():
         response.delete_cookie("firebase_session")
         return response
 
-    response = make_response(render_template("chat.html", user=user))
+    try:
+        result = placement_result_doc(user).get(retry=None, timeout=5).to_dict()
+    except (GoogleAPIError, FirebaseError):
+        app.logger.exception("Không đọc được trình độ viết khi mở chatbot")
+        result = None
+
+    response = make_response(render_template("chat.html", user=user, result=result))
     response.headers["Cache-Control"] = "no-store"
     return response
 
