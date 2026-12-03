@@ -1,0 +1,226 @@
+{
+  "A1": [
+    {
+      "question": "I ___ a student.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "My brother ___ two cats.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "We eat breakfast ___ seven o'clock.",
+      "options": [
+        "on",
+        "to",
+        "at"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "There are three ___ on the desk.",
+      "options": [
+        "books",
+        "book",
+        "a book"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "___ is your name?",
+      "options": [
+        "Who",
+        "What",
+        "How many"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Look at Anna. ___ is my sister.",
+      "options": [
+        "He",
+        "They",
+        "She"
+      ],
+      "answer_index": 2
+    }
+  ],
+  "A2": [
+    {
+      "question": "We ___ the museum last Saturday.",
+      "options": [
+        "visited",
+        "visit",
+        "are visiting"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "This bag is ___ than mine.",
+      "options": [
+        "heaviest",
+        "heavier",
+        "heavy"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "We haven't got ___ milk left.",
+      "options": [
+        "many",
+        "a",
+        "any"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I stayed at home ___ I was ill.",
+      "options": [
+        "because",
+        "but",
+        "or"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "What ___ you doing when I called?",
+      "options": [
+        "did",
+        "were",
+        "have"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I need ___ some bread on my way home.",
+      "options": [
+        "buy",
+        "bought",
+        "to buy"
+      ],
+      "answer_index": 2
+    }
+  ],
+  "B1": [
+    {
+      "question": "If it rains tomorrow, we ___ the picnic.",
+      "options": [
+        "will cancel",
+        "would have cancelled",
+        "had cancelled"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I have lived here ___ I left school.",
+      "options": [
+        "for",
+        "since",
+        "during"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The bike ___ yesterday while I was shopping.",
+      "options": [
+        "has stolen",
+        "is stealing",
+        "was stolen"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I'm used to ___ the bus every morning.",
+      "options": [
+        "taking",
+        "take",
+        "took"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "She asked me where ___.",
+      "options": [
+        "did I live",
+        "I lived",
+        "do I live"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "We missed the bus, ___ we decided to walk.",
+      "options": [
+        "although",
+        "unless",
+        "so"
+      ],
+      "answer_index": 2
+    }
+  ],
+  "B2": [
+    {
+      "question": "If I had read the instructions, I ___ that mistake yesterday.",
+      "options": [
+        "wouldn't have made",
+        "wouldn't make",
+        "didn't make"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I wish you ___ me about the delay yesterday.",
+      "options": [
+        "would tell",
+        "had told",
+        "tell"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The proposal was rejected ___ its potential benefits.",
+      "options": [
+        "although",
+        "even though",
+        "despite"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "By the time the next review takes place, the team ___ the trial.",
+      "options": [
+        "will have completed",
+        "had completed",
+        "would have completed"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The report, ___ findings caused concern, was published on Friday.",
+      "options": [
+        "which",
+        "whose",
+        "whom"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I didn't see Sam leave. He ___ through the side door earlier.",
+      "options": [
+        "might go",
+        "might be going",
+        "might have gone"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

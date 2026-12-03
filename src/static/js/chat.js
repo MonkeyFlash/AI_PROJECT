@@ -1,6 +1,7 @@
 const form = document.querySelector("#chat-form");
 const input = document.querySelector("#chat-input");
 const send = document.querySelector("#chat-send");
+const exercise = document.querySelector("#chat-exercise");
 const messages = document.querySelector("#chat-messages");
 const statusMessage = document.querySelector("#chat-status");
 const errorMessage = document.querySelector("#chat-error");
@@ -47,6 +48,53 @@ function buildTutorReply(text) {
     return body;
 }
 
+function renderQuiz(entry, questions) {
+    const quiz = document.createElement("form");
+    quiz.className = "exercise-quiz";
+    const fields = questions.map(({ question, options }, index) => {
+        const field = document.createElement("fieldset");
+        const title = document.createElement("legend");
+        title.textContent = `${index + 1}. ${question}`;
+        field.append(title);
+        options.forEach((option, i) => {
+            const label = document.createElement("label");
+            const radio = document.createElement("input");
+            radio.type = "radio";
+            radio.name = `question-${index}`;
+            radio.value = String(i);
+            radio.required = true;
+            label.append(radio, document.createTextNode(" " + option));
+            field.append(label);
+        });
+        quiz.append(field);
+        return field;
+    });
+    const submit = document.createElement("button");
+    submit.type = "submit";
+    submit.className = "btn btn-purple";
+    submit.textContent = "Chấm bài";
+    const result = document.createElement("p");
+    result.setAttribute("role", "status");
+    quiz.append(submit, result);
+    quiz.addEventListener("submit", event => {
+        event.preventDefault();
+        let score = 0;
+        fields.forEach((field, index) => {
+            const { options, answer_index } = questions[index];
+            const correct = Number(field.querySelector(":checked").value) === answer_index;
+            if (correct) score++;
+            const feedback = document.createElement("p");
+            feedback.textContent = correct ? "Đúng!" : "Đáp án đúng: " + options[answer_index];
+            field.append(feedback);
+            field.disabled = true;
+        });
+        result.textContent = `Bạn trả lời đúng ${score}/${questions.length} câu.`;
+        submit.disabled = true;
+    });
+    entry.append(quiz);
+    entry.scrollIntoView({block: "start"});
+}
+
 function appendMessage(author, text, fromUser = false) {
     const entry = document.createElement("div");
     entry.classList.add("chat-message");
@@ -77,14 +125,16 @@ input.addEventListener("keydown", (event) => {
 form.addEventListener("submit", async (event) => {
     event.preventDefault();
     const draft = input.value;
-    const message = draft.trim();
+    const assigning = event.submitter === exercise;
+    const message = assigning ? "Giao bài tập" : draft.trim();
     if (!message || send.disabled) {
         return;
     }
 
-    input.value = "";
+    if (!assigning) input.value = "";
     input.readOnly = true;
     send.disabled = true;
+    exercise.disabled = true;
     errorMessage.textContent = "";
     statusMessage.textContent = "Gia sư AI đang trả lời…";
     const pending = appendMessage("Bạn", message, true);
@@ -92,11 +142,11 @@ form.addEventListener("submit", async (event) => {
     let endpointMissing = false;
 
     try {
-        const response = await fetch(form.action, {
+        const response = await fetch(assigning ? exercise.dataset.url : form.action, {
             method: "POST",
             credentials: "same-origin",
             headers: { "Content-Type": "application/json", Accept: "application/json" },
-            body: JSON.stringify({ message }),
+            body: JSON.stringify(assigning ? {} : { message }),
         });
 
         if (response.status === 401) {
@@ -114,7 +164,14 @@ form.addEventListener("submit", async (event) => {
         if (typeof data?.reply !== "string" || !data.reply.trim()) {
             throw new Error("Invalid chat reply");
         }
-        appendMessage("Gia sư AI", data.reply);
+        const entry = appendMessage("Gia sư AI", data.reply);
+        if (assigning && data.questions) renderQuiz(entry, data.questions);
+        if (assigning && data.needs_placement) {
+            const link = document.createElement("a");
+            link.href = exercise.dataset.placement;
+            link.textContent = "Làm bài kiểm tra đầu vào";
+            entry.append(link);
+        }
     } catch {
         pending.remove();
         input.value = draft;
@@ -126,6 +183,7 @@ form.addEventListener("submit", async (event) => {
             statusMessage.textContent = "";
             input.readOnly = false;
             send.disabled = false;
+            exercise.disabled = false;
             input.focus();
         }
     }

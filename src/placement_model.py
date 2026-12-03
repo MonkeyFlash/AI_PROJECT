@@ -1,50 +1,50 @@
+import re
 import sys
 from functools import lru_cache
 from pathlib import Path
 
 import joblib
+import numpy as np
 
-
-# Khi chạy python src/app.py, Python cần thư mục gốc để tìm module ml.
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.append(str(PROJECT_ROOT))
 
 from ml.embedding import EMBEDDING_MODEL, embed_texts
-from ml.writing_features import writing_features
+
+MODEL_PATH = PROJECT_ROOT / "ml" / "models" / "cefr_sp_logistic.joblib"
 
 
-MODEL_PATH = PROJECT_ROOT / "ml" / "models" / "cefr_writing_v2.joblib"
+def word_features(sentence):
+    words = re.findall(r"[A-Za-z]+(?:'[A-Za-z]+)*", sentence)
+    count = len(words)
+    letters = sum(len(word.replace("'", "")) for word in words)
+    return [count, letters / count if count else 0.0]
 
 
 @lru_cache(maxsize=1)
-def load_writing_model():
-    # Chỉ tải file mô hình do project tạo, rồi dùng lại cho các lượt nộp sau.
+def load_model():
     try:
         saved = joblib.load(MODEL_PATH)
-        model_name = saved["embedding_model"]
-        classifier = saved["classifier"]
-        embedding_size = saved["embedding_size"]
+        if saved["embedding_model"] != EMBEDDING_MODEL or saved["extra_features"] != ["word_count", "average_word_length"]:
+            raise ValueError("Cấu hình đặc trưng không khớp với notebook.")
+        return saved["classifier"], saved["scaler"]
     except Exception as error:
-        raise RuntimeError("Không tải được mô hình chấm bài viết.") from error
-
-    if model_name != EMBEDDING_MODEL:
-        raise RuntimeError("Model embedding khác model đã dùng khi huấn luyện.")
-    return classifier, embedding_size
+        raise RuntimeError("Không tải được mô hình CEFR-SP.") from error
 
 
-def predict_writing_level(answer_text: str) -> str:
-    classifier, embedding_size = load_writing_model()
-    vectors = embed_texts([answer_text])
-
-    if not isinstance(vectors, list) or len(vectors) != 1:
-        raise RuntimeError("Ollama phải trả về một vector cho một bài viết.")
-    vector = vectors[0]
-    if not isinstance(vector, list) or len(vector) != embedding_size:
-        raise RuntimeError("Vector bài viết có số chiều không đúng.")
-
+def predict_text_difficulty(text):
+    classifier, scaler = load_model()
+    sentences = [s for s in re.split(r"(?<=[.!?])\s+", text.strip()) if word_features(s)[0]]
+    if not sentences:
+        raise ValueError("Hãy nhập văn bản tiếng Anh.")
+    vectors = embed_texts(sentences)
     try:
-        features = writing_features(answer_text, vector)
-        return str(classifier.predict([features])[0])
-    except (ValueError, TypeError, IndexError) as error:
-        raise RuntimeError("Không dự đoán được trình độ viết.") from error
+        # Ghép hai đặc trưng theo đúng thứ tự và thang đo của notebook.
+        extra = scaler.transform([word_features(s) for s in sentences])
+        features = np.column_stack((np.asarray(vectors, dtype=np.float32), extra))
+        # Với đoạn nhiều câu, lấy mức có xác suất trung bình cao nhất.
+        scores = classifier.predict_proba(features).mean(axis=0)
+        return str(classifier.classes_[scores.argmax()])
+    except (ValueError, TypeError) as error:
+        raise RuntimeError("Không đánh giá được độ khó của văn bản.") from error

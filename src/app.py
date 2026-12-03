@@ -17,7 +17,8 @@ from google.api_core.exceptions import GoogleAPIError
 from firebase_admin.exceptions import FirebaseError
 from datetime import timedelta
 from pathlib import Path
-from placement_model import predict_writing_level
+from random import sample
+from placement_model import predict_text_difficulty, word_features
 import time
 
 
@@ -164,7 +165,7 @@ def session_login():
 
 def placement_result_doc(user):
     # UID lấy từ phiên Firebase đã xác thực. Mỗi tài khoản có một kết quả mới nhất.
-    return firestore.client().collection("users").document(user["uid"]).collection("placement").document("latest")
+    return firestore.client().collection("users").document(user["uid"]).collection("placement").document("latest_text_difficulty")
 
 
 @app.route("/home")
@@ -268,13 +269,13 @@ def placement():
             return "Invalid writing prompt", 400
 
         answer_text = request.form.get("answer_text", "").strip()
-        if len(answer_text) > 2000 or len(answer_text.split()) < 30:
-            error = "Vui lòng viết ít nhất 30 từ và tối đa 2.000 ký tự."
+        if len(answer_text) > 2000 or word_features(answer_text)[0] < 20:
+            error = "Vui lòng viết ít nhất 20 từ và tối đa 2.000 ký tự."
             status = 400
         else:
             # Chỉ gửi bài viết hợp lệ sang mô hình. Giữ lại bài nếu chấm gặp lỗi.
             try:
-                predicted_level = predict_writing_level(answer_text)
+                predicted_level = predict_text_difficulty(answer_text)
             except RuntimeError:
                 app.logger.exception("Không thể chấm bài kiểm tra đầu vào")
                 error = "Chưa thể chấm bài lúc này. Bài viết vẫn ở bên dưới để bạn thử lại."
@@ -289,7 +290,7 @@ def placement():
                 except (GoogleAPIError, FirebaseError):
                     app.logger.exception("Không lưu được kết quả đầu vào")
                     reviewed = False
-                    error = f"Trình độ viết dự đoán: {predicted_level}. Chưa lưu được kết quả. Bạn có thể nộp lại."
+                    error = f"Độ khó văn bản dự đoán: {predicted_level}. Chưa lưu được kết quả. Bạn có thể nộp lại."
                     status = 503
 
     response = make_response(render_template(
@@ -312,7 +313,7 @@ def chat():
     try:
         result = placement_result_doc(user).get(retry=None, timeout=5).to_dict()
     except (GoogleAPIError, FirebaseError):
-        app.logger.exception("Không đọc được trình độ viết khi mở chatbot")
+        app.logger.exception("Không đọc được độ khó văn bản khi mở chatbot")
         result = None
 
     response = make_response(render_template("chat.html", user=user, result=result))
@@ -335,6 +336,27 @@ def logout():
     response.delete_cookie("firebase_session")
 
     return response
+
+@app.post("/api/chat/exercise")
+def assign_exercise():
+    if not same_origin():
+        return jsonify(error="Invalid origin"), 403
+    user = get_current_user()
+    if not user:
+        return jsonify(error="Bạn cần đăng nhập."), 401
+    try:
+        result = placement_result_doc(user).get(retry=None, timeout=5).to_dict() or {}
+    except (GoogleAPIError, FirebaseError):
+        app.logger.exception("Không đọc được mức luyện tập")
+        return jsonify(error="Chưa tải được mức luyện tập. Bạn hãy thử lại."), 503
+
+    bank_path = Path(app.root_path) / "data" / "exercises.json"
+    exercises = app.json.loads(bank_path.read_text(encoding="utf-8"))
+    level = result.get("level")
+    if level not in exercises:
+        return jsonify(reply="Bạn hãy làm bài kiểm tra đầu vào để mình chọn bài phù hợp.", needs_placement=True)
+    return jsonify(reply=f"Bài tập {level} · Chọn một đáp án cho mỗi câu.", questions=sample(exercises[level], 5))
+
 
 @app.route("/api/chat", methods=["POST"])
 def chat_api():

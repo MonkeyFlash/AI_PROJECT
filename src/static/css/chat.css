@@ -191,3 +191,6 @@
         padding-inline: 10px;
     }
 }
+
+.exercise-quiz fieldset { margin: 1rem 0; padding: .6rem; min-width: 0; border: 1px solid #ccc; border-radius: .5rem; }
+.exercise-quiz label { display: block; padding: .25rem; cursor: pointer; }

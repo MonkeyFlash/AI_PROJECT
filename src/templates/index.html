@@ -168,7 +168,7 @@
                             <i class="fa-solid fa-clipboard-check"></i>
                         </div>
                         <h3>Kiểm tra đầu vào</h3>
-                        <p>Viết một đoạn tiếng Anh để đánh giá trình độ viết của bạn.</p>
+                        <p>Viết một đoạn tiếng Anh để ước lượng độ khó của văn bản.</p>
                         <a href="{{ url_for('placement') }}" class="btn btn-purple">
                             {{ 'Làm lại bài kiểm tra' if result else 'Bắt đầu kiểm tra' }}
                             <i class="fa-solid fa-arrow-right"></i>
@@ -187,7 +187,7 @@
 
                 <div class="section-header">
 
-                    <h3>Kết quả đánh giá năng lực</h3>
+                    <h3>Kết quả đánh giá độ khó văn bản</h3>
 
                     <i class="fa-solid fa-chart-simple"></i>
 
@@ -195,14 +195,14 @@
 
                 {% if result %}
                     <div class="result-item">
-                        <p class="result-label">Trình độ viết dự đoán (CEFR)</p>
+                        <p class="result-label">Độ khó văn bản dự đoán (CEFR)</p>
                         <h2 class="level-value">{{ result.level }}</h2>
                         <small>Bài kiểm tra đầu vào gần nhất</small>
                     </div>
                 {% elif result_error %}
                     <p class="result-description" role="alert">Chưa tải được kết quả. Hãy tải lại trang.</p>
                 {% else %}
-                    <p class="result-description">Hoàn thành bài kiểm tra đầu vào để xem trình độ viết của bạn.</p>
+                    <p class="result-description">Hoàn thành bài kiểm tra đầu vào để xem độ khó của văn bản.</p>
                 {% endif %}
 
             </section>

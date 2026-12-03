@@ -30,14 +30,14 @@
         {% if reviewed %}
         <h2>Bài viết của bạn</h2>
         <p class="placement-answer" lang="en">{{ answer_text }}</p>
-        <p>Trình độ viết dự đoán: <strong>{{ predicted_level }}</strong></p>
+        <p>Độ khó văn bản dự đoán: <strong>{{ predicted_level }}</strong></p>
         <a href="{{ url_for('placement') }}" class="btn btn-purple">Làm bài mới</a>
         {% else %}
         <form class="placement-form" method="post" action="{{ url_for('placement') }}">
             {# Gửi mã đề để Flask tìm lại đúng câu hỏi khi nhận bài. #}
             <input type="hidden" name="prompt_id" value="{{ prompt.id }}">
             <label for="answer-text">Câu trả lời của bạn</label>
-            <p id="answer-hint">Viết ít nhất 30 từ. Tối đa 2.000 ký tự.</p>
+            <p id="answer-hint">Viết ít nhất 20 từ. Tối đa 2.000 ký tự.</p>
             {% if error %}<p class="placement-error" role="alert">{{ error }}</p>{% endif %}
             <textarea id="answer-text" name="answer_text" rows="8" lang="en"
                       maxlength="2000" required aria-describedby="answer-hint">{{ answer_text }}</textarea>
