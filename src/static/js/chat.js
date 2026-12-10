@@ -48,6 +48,10 @@ function buildTutorReply(text) {
     return body;
 }
 
+// Lưu các lượt đã hoàn tất trong tab hiện tại để hiểu câu hỏi tiếp nối.
+const chatHistory = [];
+let currentQuiz = null;
+
 function renderQuiz(entry, questions) {
     const quiz = document.createElement("form");
     quiz.className = "exercise-quiz";
@@ -90,6 +94,13 @@ function renderQuiz(entry, questions) {
         });
         result.textContent = `Bạn trả lời đúng ${score}/${questions.length} câu.`;
         submit.disabled = true;
+    });
+    currentQuiz = () => questions.map((question, i) => {
+        const selected = fields[i].querySelector(":checked");
+        return {
+            id: question.exercise_id,
+            choice: selected ? String.fromCharCode(65 + Number(selected.value)) : null,
+        };
     });
     entry.append(quiz);
     entry.scrollIntoView({block: "start"});
@@ -146,7 +157,7 @@ form.addEventListener("submit", async (event) => {
             method: "POST",
             credentials: "same-origin",
             headers: { "Content-Type": "application/json", Accept: "application/json" },
-            body: JSON.stringify(assigning ? {} : { message }),
+            body: JSON.stringify(assigning ? {} : { message, history: chatHistory, quiz: currentQuiz?.() }),
         });
 
         if (response.status === 401) {
@@ -165,7 +176,18 @@ form.addEventListener("submit", async (event) => {
             throw new Error("Invalid chat reply");
         }
         const entry = appendMessage("Gia sư AI", data.reply);
-        if (assigning && data.questions) renderQuiz(entry, data.questions);
+        let context = data.reply;
+        if (/^Bài tập (A1|A2|B1|B2)\b/.test(data.reply)) currentQuiz = null;
+        if (assigning && data.questions) {
+            renderQuiz(entry, data.questions);
+            const items = data.questions.map(({ exercise_id, question, options }, index) => {
+                const choices = options.map((option, i) => String.fromCharCode(65 + i) + ". " + option);
+                return [String(index + 1) + ". " + exercise_id + ". " + question, ...choices].join("\n");
+            });
+            context += "\n" + items.join("\n");
+        }
+        chatHistory.push({ role: "user", content: message }, { role: "assistant", content: context });
+        if (chatHistory.length > 12) chatHistory.splice(0, 2);
         if (assigning && data.needs_placement) {
             const link = document.createElement("a");
             link.href = exercise.dataset.placement;

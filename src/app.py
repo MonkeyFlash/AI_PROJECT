@@ -17,7 +17,7 @@ from google.api_core.exceptions import GoogleAPIError
 from firebase_admin.exceptions import FirebaseError
 from datetime import timedelta
 from pathlib import Path
-from random import sample
+from tools import VALID_LEVELS, draw_quiz
 from placement_model import predict_text_difficulty, word_features
 import time
 
@@ -350,12 +350,14 @@ def assign_exercise():
         app.logger.exception("Không đọc được mức luyện tập")
         return jsonify(error="Chưa tải được mức luyện tập. Bạn hãy thử lại."), 503
 
-    bank_path = Path(app.root_path) / "data" / "exercises.json"
-    exercises = app.json.loads(bank_path.read_text(encoding="utf-8"))
     level = result.get("level")
-    if level not in exercises:
+    if level not in VALID_LEVELS:
         return jsonify(reply="Bạn hãy làm bài kiểm tra đầu vào để mình chọn bài phù hợp.", needs_placement=True)
-    return jsonify(reply=f"Bài tập {level} · Chọn một đáp án cho mỗi câu.", questions=sample(exercises[level], 5))
+    try:
+        questions = draw_quiz(level)
+    except (OSError, ValueError, KeyError):
+        return jsonify(error="Chưa tải được đề luyện tập."), 503
+    return jsonify(reply=f"Bài tập {level} · Chọn một đáp án cho mỗi câu.", questions=questions)
 
 
 @app.route("/api/chat", methods=["POST"])
@@ -373,8 +375,20 @@ def chat_api():
     if not isinstance(message, str) or not message.strip():
         return jsonify(error="Vui lòng nhập tin nhắn"), 400
 
+    history = data.get("history", [])
+    if not isinstance(history, list) or len(history) > 12:
+        return jsonify(error="Lịch sử hội thoại không hợp lệ."), 400
+    turns = []
+    for turn in history:
+        if not isinstance(turn, dict) or turn.get("role") not in ("user", "assistant"):
+            return jsonify(error="Lượt chat không hợp lệ."), 400
+        content = turn.get("content")
+        if not isinstance(content, str):
+            return jsonify(error="Nội dung lịch sử không hợp lệ."), 400
+        turns.append({"role": turn["role"], "content": content[:6000]})
+
     try:
-        reply = tutor_chat(message.strip(), user=user)
+        reply = tutor_chat(message.strip(), user=user, history=turns, quiz_selections=data.get("quiz"))
     except APIError:
         app.logger.exception("Lỗi khi gọi Ollama")
         return jsonify(error="Không nhận được phản hồi từ Ollama"), 502

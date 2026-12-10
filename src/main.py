@@ -1,11 +1,12 @@
 import json
+import re
 import sys
 from pathlib import Path
 from typing import Any
 
 from openai import OpenAI
 
-from tools import TOOL_SCHEMAS, execute_tool
+from tools import review_current_quiz, merge_quiz_correction, grade_quiz_choices, recent_quiz_items, recent_quiz_answers, TOOL_SCHEMAS, VALID_LEVELS, execute_tool, generate_exercise, get_user_level
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -75,6 +76,14 @@ def _parse_tool_arguments(raw_arguments: Any) -> tuple[dict[str, Any] | None, st
 
 
 # ================= VÒNG LẶP AGENT DÙNG CHUNG =================
+
+def format_quiz(quiz):
+    lines = [f"Bài tập {quiz['level']}"]
+    for item in quiz["exercises"]:
+        lines.append(f"\n{item['exercise_id']}. {item['question']}")
+        lines.extend(f"{opt['label']}. {opt['text']}" for opt in item["options"])
+    return "\n".join(lines)
+
 
 def run_agent_loop(
     messages: list[dict[str, Any]],
@@ -150,6 +159,11 @@ def run_agent_loop(
             if verbose:
                 print(f"[Agent step {step}] {tool_name}({args}) -> {tool_output}")
 
+            if tool_name == "generate_exercise":
+                quiz = json.loads(tool_output)
+                if quiz.get("ok"):
+                    return format_quiz(quiz)
+
             # 5d. Gửi kết quả tool (role="tool", khớp đúng tool_call_id) vào `messages`
             #     rồi quay lại BƯỚC 1 ở vòng lặp kế tiếp để LLM đọc kết quả này
             messages.append(
@@ -178,12 +192,70 @@ def chat(
     user_message: str,
     user: dict[str, Any] | None = None,
     history: list[dict[str, Any]] | None = None,
+    quiz_selections=None,
 ) -> str:
     """Điểm vào chính cho cả Terminal và Flask (/api/chat)."""
     # Bước 1: Tạo danh sách messages bắt đầu bằng system prompt
     messages: list[dict[str, Any]] = [
         {"role": "system", "content": build_system_prompt()},
     ]
+
+    command = " ".join(user_message.casefold().split()).rstrip(".!?")
+    if re.search(r"\b(?:xem lại bài|chữa bài|sửa bài|kiểm tra bài vừa làm)\b", command):
+        # Nếu đã nộp qua chat, dùng kết quả gần nhất thuộc đúng đề.
+        for turn in reversed(history or []):
+            if turn["role"] != "assistant":
+                continue
+            content = turn["content"]
+            if content.startswith("Bài tập "):
+                break
+            if content.startswith("Câu 1:") and "\nKết quả:" in content:
+                return content
+        if quiz_selections:
+            return review_current_quiz(quiz_selections)
+        if recent_quiz_items(history or []):
+            return "Bạn hãy gửi các đáp án theo thứ tự của đề vừa giao để mình chấm và chỉ ra câu cần sửa."
+        return "Mình chưa thấy bài làm trong cuộc trò chuyện này. Bạn hãy gửi bài muốn xem lại."
+
+    if history and re.fullmatch(r"[a-z](?:[\s,;/–—-]+[a-z])*", command):
+        choices = re.findall("[A-Z]", command.upper())
+        items = recent_quiz_items(history)
+        if items:
+            previous = history[-1]
+            if previous["role"] == "assistant":
+                choices = merge_quiz_correction(items, choices, previous["content"])
+            return grade_quiz_choices(items, choices, user)
+        messages[0]["content"] += (
+            "\nNgười học gửi các lựa chọn theo thứ tự từng câu của đề gần nhất. "
+            "Hãy dùng đề trong lịch sử để chấm từng câu hoặc báo rõ số đáp án còn thiếu."
+        )
+
+    if history and command in {"cho đáp án", "đáp án", "cho mình đáp án", "cho tôi đáp án",
+                               "cho đáp án đi", "cho đáp án bài vừa rồi", "cho t đáp án"}:
+        key = recent_quiz_answers(history)
+        if key:
+            return key
+
+    if user:
+        # Mỗi request web là một lượt mới. Đọc mức của chính tài khoản đang chat.
+        profile = get_user_level(user)
+        level = profile.get("level")
+        if command in {"giao bài tập", "cho mình bài tập", "cho tôi bài tập", "giao bài tập cho mình"}:
+            if not profile.get("ok"):
+                return "Chưa đọc được mức luyện tập. Bạn hãy thử lại."
+            if level not in VALID_LEVELS:
+                return "Bạn hãy làm bài kiểm tra đầu vào để mình chọn bài phù hợp."
+            quiz = generate_exercise(level)
+            if not quiz["ok"]:
+                return quiz["error"]
+            return format_quiz(quiz)
+
+        if level in VALID_LEVELS:
+            messages[0]["content"] += (
+                f"\nMức luyện tập đã lưu của học sinh là {level}. Khi được yêu cầu giao bài, "
+                "hãy gọi generate_exercise ngay với mức này, trừ khi học sinh yêu cầu mức khác. "
+                "Không hỏi lại trình độ."
+            )
 
     # Bước 2: Nối thêm lịch sử hội thoại cũ (nếu có)
     if history:

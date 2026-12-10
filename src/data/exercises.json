@@ -1,16 +1,25 @@
 {
   "A1": [
     {
-      "question": "I ___ a student.",
+      "question": "Anna ___ like coffee.",
       "options": [
-        "am",
-        "is",
-        "are"
+        "is not",
+        "does not",
+        "do not"
       ],
-      "answer_index": 0
+      "answer_index": 1
     },
     {
-      "question": "My brother ___ two cats.",
+      "question": "___ is your bag? It is on the desk.",
+      "options": [
+        "When",
+        "Who",
+        "Where"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Tom ___ a new phone.",
       "options": [
         "have",
         "has",
@@ -19,16 +28,2122 @@
       "answer_index": 1
     },
     {
-      "question": "We eat breakfast ___ seven o'clock.",
+      "question": "Tom ___ English every day.",
+      "options": [
+        "studies",
+        "study",
+        "studying"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "We meet at the market ___ Monday.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Is this ___ wallet?",
+      "options": [
+        "yours",
+        "you",
+        "your"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Anna ___ a new phone.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Lucy ___ my friend.",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel ___ a new notebook.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "David ___ my friend.",
+      "options": [
+        "am",
+        "are",
+        "is"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy ___ a new bag.",
+      "options": [
+        "having",
+        "have",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "There ___ a phone on the chair.",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The park opens ___ nine o’clock.",
+      "options": [
+        "at",
+        "on",
+        "in"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "This is ___ key. It belongs to me.",
+      "options": [
+        "me",
+        "I",
+        "my"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Is this ___ ticket?",
+      "options": [
+        "yours",
+        "you",
+        "your"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I ___ a book in my bag.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Please ___ the notebook to me.",
+      "options": [
+        "give",
+        "giving",
+        "gives"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "David ___ a new key.",
+      "options": [
+        "have",
+        "having",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Maria ___ a new wallet.",
+      "options": [
+        "have",
+        "having",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I ___ a bag in my bag.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Please ___ the book to me.",
+      "options": [
+        "give",
+        "gives",
+        "giving"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Emma ___ a new wallet.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Jack ___ a new book.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Maria ___ a new camera.",
+      "options": [
+        "having",
+        "has",
+        "have"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "David ___ a new book.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I ___ at the library now.",
+      "options": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "We meet at the museum ___ Monday.",
       "options": [
         "on",
-        "to",
+        "in",
+        "at"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "___ you like this book?",
+      "options": [
+        "Are",
+        "Does",
+        "Do"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The hospital opens ___ nine o’clock.",
+      "options": [
+        "on",
+        "in",
         "at"
       ],
       "answer_index": 2
     },
     {
-      "question": "There are three ___ on the desk.",
+      "question": "The school opens ___ nine o’clock.",
+      "options": [
+        "at",
+        "on",
+        "in"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Daniel ___ a new camera.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Is this ___ jacket?",
+      "options": [
+        "your",
+        "yours",
+        "you"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "We meet at the station ___ Monday.",
+      "options": [
+        "in",
+        "at",
+        "on"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I ___ a camera in my bag.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Emma ___ a new phone.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "___ is your key? It is on the desk.",
+      "options": [
+        "Where",
+        "Who",
+        "When"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "This is ___ camera. It belongs to me.",
+      "options": [
+        "I",
+        "my",
+        "me"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "They ___ at the station today.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "___ you like this jacket?",
+      "options": [
+        "Does",
+        "Do",
+        "Are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Lucy ___ a new phone.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I go to the office ___ the morning.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I ___ at the school now.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom ___ a new bottle.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I ___ a notebook in my bag.",
+      "options": [
+        "having",
+        "has",
+        "have"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy ___ a new wallet.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The station opens ___ nine o’clock.",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben ___ a new camera.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Jack ___ a new notebook.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Sophie ___ a new ticket.",
+      "options": [
+        "having",
+        "have",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Maria ___ a new phone.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Daniel ___ like coffee.",
+      "options": [
+        "do not",
+        "is not",
+        "does not"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David ___ a new wallet.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Tom and I ___ classmates.",
+      "options": [
+        "am",
+        "are",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I ___ at the market now.",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Please ___ the jacket to me.",
+      "options": [
+        "give",
+        "gives",
+        "giving"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "There ___ a wallet on the chair.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I ___ a wallet in my bag.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Emma ___ like coffee.",
+      "options": [
+        "is not",
+        "does not",
+        "do not"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Tom ___ a new camera.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Anna ___ a new camera.",
+      "options": [
+        "have",
+        "having",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy ___ English every day.",
+      "options": [
+        "studies",
+        "study",
+        "studying"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Is this ___ phone?",
+      "options": [
+        "your",
+        "you",
+        "yours"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie ___ my friend.",
+      "options": [
+        "am",
+        "are",
+        "is"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I ___ a ticket in my bag.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I go to the airport ___ the morning.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Maria and I ___ classmates.",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I ___ at the station now.",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Ben ___ my friend.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I ___ a key in my bag.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "This is ___ notebook. It belongs to me.",
+      "options": [
+        "I",
+        "me",
+        "my"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "There ___ a notebook on the chair.",
+      "options": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom ___ like coffee.",
+      "options": [
+        "is not",
+        "do not",
+        "does not"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Sophie ___ a new book.",
+      "options": [
+        "have",
+        "having",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Jack ___ a new wallet.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie ___ a new camera.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "___ is your camera? It is on the desk.",
+      "options": [
+        "When",
+        "Where",
+        "Who"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Is this ___ key?",
+      "options": [
+        "your",
+        "yours",
+        "you"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Daniel ___ a new key.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I ___ a jacket in my bag.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "They ___ at the school today.",
+      "options": [
+        "am",
+        "are",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Tom ___ a new key.",
+      "options": [
+        "having",
+        "has",
+        "have"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Tom ___ a new jacket.",
+      "options": [
+        "having",
+        "has",
+        "have"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I ___ a phone in my bag.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I go to the library ___ the morning.",
+      "options": [
+        "at",
+        "on",
+        "in"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The airport opens ___ nine o’clock.",
+      "options": [
+        "on",
+        "at",
+        "in"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Jack ___ like coffee.",
+      "options": [
+        "is not",
+        "do not",
+        "does not"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David ___ a new jacket.",
+      "options": [
+        "have",
+        "having",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I ___ at the airport now.",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David ___ a new phone.",
+      "options": [
+        "having",
+        "has",
+        "have"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Please ___ the key to me.",
+      "options": [
+        "give",
+        "gives",
+        "giving"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Jack ___ a new bottle.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "They ___ at the museum today.",
+      "options": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy ___ like coffee.",
+      "options": [
+        "do not",
+        "is not",
+        "does not"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The cinema opens ___ nine o’clock.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Is this ___ bag?",
+      "options": [
+        "you",
+        "your",
+        "yours"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Is this ___ camera?",
+      "options": [
+        "your",
+        "yours",
+        "you"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie ___ a new bag.",
+      "options": [
+        "having",
+        "have",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David ___ a new ticket.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "There are three ___ on the table.",
+      "options": [
+        "book",
+        "books",
+        "a book"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Anna ___ a new jacket.",
+      "options": [
+        "have",
+        "having",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "They ___ at the office today.",
+      "options": [
+        "are",
+        "am",
+        "is"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Lucy ___ a new jacket.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "___ is your bottle? It is on the desk.",
+      "options": [
+        "When",
+        "Where",
+        "Who"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "There ___ a bottle on the chair.",
+      "options": [
+        "am",
+        "are",
+        "is"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Please ___ the wallet to me.",
+      "options": [
+        "gives",
+        "giving",
+        "give"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Daniel ___ a new phone.",
+      "options": [
+        "have",
+        "having",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "___ is your jacket? It is on the desk.",
+      "options": [
+        "Where",
+        "When",
+        "Who"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Maria ___ a new bottle.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "___ is your notebook? It is on the desk.",
+      "options": [
+        "Who",
+        "Where",
+        "When"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "David ___ English every day.",
+      "options": [
+        "study",
+        "studies",
+        "studying"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Emma ___ English every day.",
+      "options": [
+        "studying",
+        "study",
+        "studies"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "We meet at the cinema ___ Monday.",
+      "options": [
+        "at",
+        "on",
+        "in"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Maria ___ a new jacket.",
+      "options": [
+        "having",
+        "has",
+        "have"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "There ___ a key on the chair.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Emma ___ a new bottle.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Anna ___ English every day.",
+      "options": [
+        "studying",
+        "study",
+        "studies"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Is this ___ bottle?",
+      "options": [
+        "yours",
+        "your",
+        "you"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel ___ a new bottle.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie ___ English every day.",
+      "options": [
+        "study",
+        "studies",
+        "studying"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The market opens ___ nine o’clock.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Please ___ the bag to me.",
+      "options": [
+        "give",
+        "gives",
+        "giving"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Anna ___ a new notebook.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Tom ___ a new wallet.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Maria ___ a new key.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Is this ___ book?",
+      "options": [
+        "you",
+        "yours",
+        "your"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "___ you like this phone?",
+      "options": [
+        "Do",
+        "Does",
+        "Are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I go to the park ___ the morning.",
+      "options": [
+        "in",
+        "at",
+        "on"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "We meet at the park ___ Monday.",
+      "options": [
+        "at",
+        "on",
+        "in"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Please ___ the phone to me.",
+      "options": [
+        "giving",
+        "give",
+        "gives"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Ben ___ like coffee.",
+      "options": [
+        "does not",
+        "is not",
+        "do not"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "We meet at the office ___ Monday.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The library opens ___ nine o’clock.",
+      "options": [
+        "in",
+        "at",
+        "on"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel ___ a new book.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I ___ at the hospital now.",
+      "options": [
+        "are",
+        "am",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "We meet at the hospital ___ Monday.",
+      "options": [
+        "on",
+        "at",
+        "in"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Maria ___ like coffee.",
+      "options": [
+        "is not",
+        "does not",
+        "do not"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Lucy ___ a new ticket.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I ___ at the museum now.",
+      "options": [
+        "are",
+        "am",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "This is ___ bag. It belongs to me.",
+      "options": [
+        "my",
+        "me",
+        "I"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I go to the school ___ the morning.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The office opens ___ nine o’clock.",
+      "options": [
+        "on",
+        "at",
+        "in"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Jack ___ a new ticket.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel ___ a new bag.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Please ___ the camera to me.",
+      "options": [
+        "give",
+        "giving",
+        "gives"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie ___ a new bottle.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "There ___ a camera on the chair.",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "This is ___ phone. It belongs to me.",
+      "options": [
+        "my",
+        "me",
+        "I"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "They ___ at the hospital today.",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Jack ___ English every day.",
+      "options": [
+        "studies",
+        "studying",
+        "study"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Jack ___ my friend.",
+      "options": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Please ___ the bottle to me.",
+      "options": [
+        "giving",
+        "gives",
+        "give"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "There ___ a ticket on the chair.",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "David and I ___ classmates.",
+      "options": [
+        "are",
+        "am",
+        "is"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Emma and I ___ classmates.",
+      "options": [
+        "am",
+        "are",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Lucy ___ a new book.",
+      "options": [
+        "having",
+        "have",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The museum opens ___ nine o’clock.",
+      "options": [
+        "on",
+        "at",
+        "in"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Lucy ___ a new bottle.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I go to the museum ___ the morning.",
+      "options": [
+        "in",
+        "at",
+        "on"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Please ___ the ticket to me.",
+      "options": [
+        "giving",
+        "gives",
+        "give"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Anna ___ a new bottle.",
+      "options": [
+        "having",
+        "have",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "This is ___ jacket. It belongs to me.",
+      "options": [
+        "my",
+        "me",
+        "I"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "There ___ a jacket on the chair.",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Lucy ___ a new notebook.",
+      "options": [
+        "have",
+        "having",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "They ___ at the park today.",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben ___ a new bottle.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "They ___ at the cinema today.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "___ you like this bag?",
+      "options": [
+        "Does",
+        "Are",
+        "Do"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Jack ___ a new jacket.",
+      "options": [
+        "have",
+        "having",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Jack ___ a new key.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben ___ a new notebook.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "We meet at the airport ___ Monday.",
+      "options": [
+        "at",
+        "on",
+        "in"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "___ is your phone? It is on the desk.",
+      "options": [
+        "Where",
+        "When",
+        "Who"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I go to the hospital ___ the morning.",
+      "options": [
+        "on",
+        "at",
+        "in"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Emma ___ a new jacket.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Daniel ___ English every day.",
+      "options": [
+        "studies",
+        "study",
+        "studying"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "David ___ a new camera.",
+      "options": [
+        "having",
+        "have",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Ben and I ___ classmates.",
+      "options": [
+        "am",
+        "are",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I go to the market ___ the morning.",
+      "options": [
+        "at",
+        "on",
+        "in"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "___ is your ticket? It is on the desk.",
+      "options": [
+        "Where",
+        "When",
+        "Who"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Anna ___ my friend.",
+      "options": [
+        "am",
+        "are",
+        "is"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David ___ like coffee.",
+      "options": [
+        "is not",
+        "do not",
+        "does not"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Emma ___ a new ticket.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Lucy ___ a new camera.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie and I ___ classmates.",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "We meet at the school ___ Monday.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Maria ___ my friend.",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "___ is your book? It is on the desk.",
+      "options": [
+        "Who",
+        "Where",
+        "When"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Ben ___ a new key.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Jack ___ a new bag.",
+      "options": [
+        "having",
+        "has",
+        "have"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "___ you like this ticket?",
+      "options": [
+        "Does",
+        "Do",
+        "Are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Ben ___ a new book.",
+      "options": [
+        "have",
+        "having",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Ben ___ a new wallet.",
+      "options": [
+        "have",
+        "having",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Maria ___ a new ticket.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "___ you like this camera?",
+      "options": [
+        "Does",
+        "Are",
+        "Do"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "We can ___ here.",
+      "options": [
+        "to work",
+        "works",
+        "work"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I ___ at the cinema now.",
+      "options": [
+        "are",
+        "am",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I ___ a bottle in my bag.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Anna ___ a new key.",
+      "options": [
+        "have",
+        "having",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "They ___ at the market today.",
+      "options": [
+        "am",
+        "are",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Emma ___ a new book.",
+      "options": [
+        "have",
+        "having",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Tom ___ a new book.",
+      "options": [
+        "have",
+        "having",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy and I ___ classmates.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Tom ___ a new bag.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Anna ___ a new ticket.",
+      "options": [
+        "having",
+        "have",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Jack ___ a new camera.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Anna ___ a new wallet.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel ___ a new wallet.",
+      "options": [
+        "have",
+        "having",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "They ___ at the airport today.",
+      "options": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "This is ___ book. It belongs to me.",
+      "options": [
+        "me",
+        "I",
+        "my"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David ___ a new bottle.",
+      "options": [
+        "having",
+        "has",
+        "have"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Emma ___ a new key.",
+      "options": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel and I ___ classmates.",
+      "options": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "This is ___ bottle. It belongs to me.",
+      "options": [
+        "I",
+        "my",
+        "me"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Tom ___ my friend.",
+      "options": [
+        "are",
+        "am",
+        "is"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "___ you like this bottle?",
+      "options": [
+        "Do",
+        "Does",
+        "Are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom ___ a new ticket.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Anna and I ___ classmates.",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Is this ___ notebook?",
+      "options": [
+        "yours",
+        "your",
+        "you"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel ___ my friend.",
+      "options": [
+        "are",
+        "am",
+        "is"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I ___ at the park now.",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "They ___ at the library today.",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Maria ___ English every day.",
+      "options": [
+        "study",
+        "studies",
+        "studying"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "There ___ a bag on the chair.",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "We meet at the library ___ Monday.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Sophie ___ a new phone.",
+      "options": [
+        "having",
+        "have",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Sophie ___ a new notebook.",
+      "options": [
+        "having",
+        "has",
+        "have"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Ben ___ a new ticket.",
+      "options": [
+        "having",
+        "has",
+        "have"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Sophie ___ a new key.",
+      "options": [
+        "having",
+        "has",
+        "have"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Emma ___ a new camera.",
+      "options": [
+        "have",
+        "having",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Ben ___ English every day.",
+      "options": [
+        "studies",
+        "studying",
+        "study"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "___ is your wallet? It is on the desk.",
+      "options": [
+        "Where",
+        "Who",
+        "When"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "This is ___ ticket. It belongs to me.",
+      "options": [
+        "I",
+        "me",
+        "my"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "There ___ a book on the chair.",
+      "options": [
+        "am",
+        "are",
+        "is"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I ___ at the office now.",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Ben ___ a new jacket.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben ___ a new bag.",
+      "options": [
+        "having",
+        "have",
+        "has"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Sophie ___ a new jacket.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie ___ like coffee.",
+      "options": [
+        "do not",
+        "is not",
+        "does not"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Those ___ are new.",
       "options": [
         "books",
         "book",
@@ -37,54 +2152,279 @@
       "answer_index": 0
     },
     {
-      "question": "___ is your name?",
+      "question": "Emma ___ a new notebook.",
       "options": [
-        "Who",
-        "What",
-        "How many"
+        "have",
+        "has",
+        "having"
       ],
       "answer_index": 1
     },
     {
-      "question": "Look at Anna. ___ is my sister.",
+      "question": "Maria ___ a new book.",
       "options": [
-        "He",
-        "They",
-        "She"
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "___ you like this notebook?",
+      "options": [
+        "Does",
+        "Are",
+        "Do"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Jack and I ___ classmates.",
+      "options": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Emma ___ my friend.",
+      "options": [
+        "are",
+        "am",
+        "is"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "___ you like this key?",
+      "options": [
+        "Does",
+        "Do",
+        "Are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel ___ a new jacket.",
+      "options": [
+        "has",
+        "having",
+        "have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I go to the station ___ the morning.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "___ you like this wallet?",
+      "options": [
+        "Are",
+        "Do",
+        "Does"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I go to the cinema ___ the morning.",
+      "options": [
+        "at",
+        "on",
+        "in"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "This is ___ wallet. It belongs to me.",
+      "options": [
+        "I",
+        "me",
+        "my"
       ],
       "answer_index": 2
     }
   ],
   "A2": [
     {
-      "question": "We ___ the museum last Saturday.",
+      "question": "Did Maria ___ your bag?",
       "options": [
-        "visited",
-        "visit",
-        "are visiting"
+        "find",
+        "found",
+        "finds"
       ],
       "answer_index": 0
     },
     {
-      "question": "This bag is ___ than mine.",
+      "question": "How ___ phones do you have?",
       "options": [
-        "heaviest",
-        "heavier",
-        "heavy"
-      ],
-      "answer_index": 1
-    },
-    {
-      "question": "We haven't got ___ milk left.",
-      "options": [
-        "many",
-        "a",
-        "any"
+        "any",
+        "much",
+        "many"
       ],
       "answer_index": 2
     },
     {
-      "question": "I stayed at home ___ I was ill.",
+      "question": "Sophie wants ___ a new bottle.",
+      "options": [
+        "to buy",
+        "bought",
+        "buy"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The hospital was closed, ___ we went home.",
+      "options": [
+        "although",
+        "so",
+        "because"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel is going ___ the museum tomorrow.",
+      "options": [
+        "visited",
+        "visit",
+        "to visit"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "We stayed at the office ___ it was raining.",
+      "options": [
+        "or",
+        "because",
+        "but"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Ben ___ the station yesterday.",
+      "options": [
+        "is visiting",
+        "visited",
+        "visits"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Jack ___ at home last night.",
+      "options": [
+        "were",
+        "was",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "David ___ the office yesterday.",
+      "options": [
+        "is visiting",
+        "visits",
+        "visited"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "You should ___ your jacket before leaving.",
+      "options": [
+        "checking",
+        "check",
+        "checked"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "We stayed at the park ___ it was raining.",
+      "options": [
+        "or",
+        "but",
+        "because"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Did Sophie ___ your camera?",
+      "options": [
+        "find",
+        "finds",
+        "found"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom is the ___ person in our class.",
+      "options": [
+        "tallest",
+        "taller",
+        "tall"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Did Ben ___ your key?",
+      "options": [
+        "find",
+        "found",
+        "finds"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Emma wants ___ a new bottle.",
+      "options": [
+        "bought",
+        "to buy",
+        "buy"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The market was closed, ___ we went home.",
+      "options": [
+        "although",
+        "so",
+        "because"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "This notebook is ___ than that one.",
+      "options": [
+        "cheaper",
+        "cheapest",
+        "cheap"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Anna usually gets up ___ than I do.",
+      "options": [
+        "early",
+        "earlier",
+        "earliest"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Sophie enjoys ___ in the evening.",
+      "options": [
+        "to reading",
+        "reading",
+        "read"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "We stayed at the museum ___ it was raining.",
       "options": [
         "because",
         "but",
@@ -93,63 +2433,2448 @@
       "answer_index": 0
     },
     {
-      "question": "What ___ you doing when I called?",
+      "question": "Jack wants ___ a new notebook.",
       "options": [
-        "did",
-        "were",
-        "have"
+        "to buy",
+        "bought",
+        "buy"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom is going ___ the market tomorrow.",
+      "options": [
+        "visited",
+        "visit",
+        "to visit"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "There is not ___ water in this glass.",
+      "options": [
+        "much",
+        "many",
+        "a few"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "We stayed at the school ___ it was raining.",
+      "options": [
+        "but",
+        "or",
+        "because"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "How ___ cameras do you have?",
+      "options": [
+        "much",
+        "any",
+        "many"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Jack wants ___ a new wallet.",
+      "options": [
+        "to buy",
+        "buy",
+        "bought"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "How ___ jackets do you have?",
+      "options": [
+        "much",
+        "many",
+        "any"
       ],
       "answer_index": 1
     },
     {
-      "question": "I need ___ some bread on my way home.",
+      "question": "I bought this wallet two days ___.",
+      "options": [
+        "last",
+        "since",
+        "ago"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The school was closed, ___ we went home.",
+      "options": [
+        "although",
+        "because",
+        "so"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy usually gets up ___ than I do.",
+      "options": [
+        "early",
+        "earliest",
+        "earlier"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "There is not ___ water in this tank.",
+      "options": [
+        "many",
+        "much",
+        "a few"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Ben usually gets up ___ than I do.",
+      "options": [
+        "earlier",
+        "earliest",
+        "early"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Lucy ___ the park yesterday.",
+      "options": [
+        "visited",
+        "visits",
+        "is visiting"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom wants ___ a new phone.",
+      "options": [
+        "buy",
+        "to buy",
+        "bought"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Tom wants ___ a new ticket.",
+      "options": [
+        "to buy",
+        "buy",
+        "bought"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Emma ___ the school yesterday.",
+      "options": [
+        "is visiting",
+        "visited",
+        "visits"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Did Emma ___ your key?",
+      "options": [
+        "finds",
+        "find",
+        "found"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "There is not ___ water in this cup.",
+      "options": [
+        "much",
+        "many",
+        "a few"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The airport was closed, ___ we went home.",
+      "options": [
+        "so",
+        "although",
+        "because"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Anna is the ___ person in our class.",
+      "options": [
+        "taller",
+        "tall",
+        "tallest"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Emma ___ the museum yesterday.",
+      "options": [
+        "visits",
+        "visited",
+        "is visiting"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Sophie is going ___ the hospital tomorrow.",
+      "options": [
+        "to visit",
+        "visit",
+        "visited"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "This wallet is ___ than that one.",
+      "options": [
+        "cheap",
+        "cheapest",
+        "cheaper"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David is going ___ the office tomorrow.",
+      "options": [
+        "visited",
+        "visit",
+        "to visit"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "How ___ keys do you have?",
+      "options": [
+        "many",
+        "any",
+        "much"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "We stayed at the hospital ___ it was raining.",
+      "options": [
+        "or",
+        "because",
+        "but"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Sophie wants ___ a new camera.",
+      "options": [
+        "bought",
+        "to buy",
+        "buy"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Did Daniel ___ your book?",
+      "options": [
+        "finds",
+        "found",
+        "find"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David ___ the hospital yesterday.",
+      "options": [
+        "is visiting",
+        "visits",
+        "visited"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Tom enjoys ___ in the evening.",
+      "options": [
+        "read",
+        "to reading",
+        "reading"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy is the ___ person in our class.",
+      "options": [
+        "tallest",
+        "tall",
+        "taller"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Would you like ___ to the museum with us?",
+      "options": [
+        "to go",
+        "went",
+        "go"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Jack is going ___ the airport tomorrow.",
+      "options": [
+        "visit",
+        "visited",
+        "to visit"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Did Jack ___ your bottle?",
+      "options": [
+        "find",
+        "finds",
+        "found"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "David usually gets up ___ than I do.",
+      "options": [
+        "earliest",
+        "earlier",
+        "early"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Maria ___ the school yesterday.",
+      "options": [
+        "visited",
+        "visits",
+        "is visiting"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "This bag is not big ___ for all my things.",
+      "options": [
+        "very",
+        "too",
+        "enough"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David enjoys ___ in the evening.",
+      "options": [
+        "read",
+        "reading",
+        "to reading"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Did Sophie ___ your ticket?",
+      "options": [
+        "finds",
+        "find",
+        "found"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "There is not ___ water in this bucket.",
+      "options": [
+        "much",
+        "many",
+        "a few"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "We stayed at the library ___ it was raining.",
+      "options": [
+        "but",
+        "or",
+        "because"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "We were ___ when the phone rang.",
+      "options": [
+        "work",
+        "to work",
+        "working"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David wants ___ a new book.",
+      "options": [
+        "to buy",
+        "bought",
+        "buy"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Did Maria ___ your key?",
+      "options": [
+        "find",
+        "finds",
+        "found"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben enjoys ___ in the evening.",
+      "options": [
+        "to reading",
+        "reading",
+        "read"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "There is not ___ water in this bottle.",
+      "options": [
+        "a few",
+        "many",
+        "much"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Maria is going ___ the cinema tomorrow.",
+      "options": [
+        "visit",
+        "visited",
+        "to visit"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Emma is the ___ person in our class.",
+      "options": [
+        "tall",
+        "taller",
+        "tallest"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David ___ the library yesterday.",
+      "options": [
+        "is visiting",
+        "visited",
+        "visits"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Did Jack ___ your ticket?",
+      "options": [
+        "finds",
+        "found",
+        "find"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Did Maria ___ your wallet?",
+      "options": [
+        "finds",
+        "found",
+        "find"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Tom ___ the airport yesterday.",
+      "options": [
+        "visits",
+        "visited",
+        "is visiting"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "This book is ___ than that one.",
+      "options": [
+        "cheap",
+        "cheaper",
+        "cheapest"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Ben wants ___ a new phone.",
+      "options": [
+        "to buy",
+        "buy",
+        "bought"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Did Anna ___ your bag?",
+      "options": [
+        "find",
+        "finds",
+        "found"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "This camera is ___ than that one.",
+      "options": [
+        "cheapest",
+        "cheaper",
+        "cheap"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Jack enjoys ___ in the evening.",
+      "options": [
+        "reading",
+        "read",
+        "to reading"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Emma ___ the hospital yesterday.",
+      "options": [
+        "visits",
+        "visited",
+        "is visiting"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Ben ___ the hospital yesterday.",
+      "options": [
+        "visited",
+        "visits",
+        "is visiting"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "You should ___ your ticket before leaving.",
+      "options": [
+        "check",
+        "checked",
+        "checking"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Lucy enjoys ___ in the evening.",
+      "options": [
+        "reading",
+        "read",
+        "to reading"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Did Sophie ___ your jacket?",
+      "options": [
+        "found",
+        "find",
+        "finds"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Tom is going ___ the park tomorrow.",
+      "options": [
+        "to visit",
+        "visit",
+        "visited"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom wants ___ a new jacket.",
+      "options": [
+        "to buy",
+        "bought",
+        "buy"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Jack is going ___ the school tomorrow.",
+      "options": [
+        "to visit",
+        "visited",
+        "visit"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Would you like ___ to the office with us?",
+      "options": [
+        "to go",
+        "went",
+        "go"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Lucy ___ the school yesterday.",
+      "options": [
+        "visited",
+        "visits",
+        "is visiting"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Would you like ___ to the hospital with us?",
+      "options": [
+        "go",
+        "to go",
+        "went"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Maria is going ___ the airport tomorrow.",
+      "options": [
+        "visit",
+        "to visit",
+        "visited"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Did Sophie ___ your wallet?",
+      "options": [
+        "found",
+        "find",
+        "finds"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Would you like ___ to the cinema with us?",
+      "options": [
+        "went",
+        "go",
+        "to go"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy ___ the airport yesterday.",
+      "options": [
+        "visited",
+        "visits",
+        "is visiting"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "David wants ___ a new wallet.",
+      "options": [
+        "bought",
+        "to buy",
+        "buy"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Ben is going ___ the park tomorrow.",
+      "options": [
+        "to visit",
+        "visit",
+        "visited"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Emma ___ the airport yesterday.",
+      "options": [
+        "visited",
+        "visits",
+        "is visiting"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben ___ the park yesterday.",
+      "options": [
+        "visits",
+        "is visiting",
+        "visited"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy ___ the library yesterday.",
+      "options": [
+        "visited",
+        "visits",
+        "is visiting"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Did Ben ___ your ticket?",
+      "options": [
+        "finds",
+        "found",
+        "find"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Would you like ___ to the airport with us?",
+      "options": [
+        "to go",
+        "go",
+        "went"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Jack ___ the station yesterday.",
+      "options": [
+        "is visiting",
+        "visited",
+        "visits"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "This box is not big ___ for all my things.",
+      "options": [
+        "enough",
+        "too",
+        "very"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Did David ___ your book?",
+      "options": [
+        "find",
+        "finds",
+        "found"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Anna ___ the office yesterday.",
+      "options": [
+        "visited",
+        "visits",
+        "is visiting"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben ___ the cinema yesterday.",
+      "options": [
+        "is visiting",
+        "visited",
+        "visits"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "This phone is ___ than that one.",
+      "options": [
+        "cheaper",
+        "cheapest",
+        "cheap"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I bought this phone two days ___.",
+      "options": [
+        "since",
+        "ago",
+        "last"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "We stayed at the station ___ it was raining.",
+      "options": [
+        "but",
+        "or",
+        "because"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "How ___ books do you have?",
+      "options": [
+        "any",
+        "many",
+        "much"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "How ___ notebooks do you have?",
+      "options": [
+        "any",
+        "much",
+        "many"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Maria ___ at home last night.",
+      "options": [
+        "is",
+        "were",
+        "was"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Emma ___ the park yesterday.",
+      "options": [
+        "visits",
+        "is visiting",
+        "visited"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Did David ___ your bottle?",
+      "options": [
+        "found",
+        "finds",
+        "find"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "We stayed at the cinema ___ it was raining.",
+      "options": [
+        "because",
+        "or",
+        "but"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "How ___ wallets do you have?",
+      "options": [
+        "any",
+        "many",
+        "much"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Emma wants ___ a new key.",
+      "options": [
+        "bought",
+        "to buy",
+        "buy"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Lucy wants ___ a new jacket.",
       "options": [
         "buy",
         "bought",
         "to buy"
       ],
       "answer_index": 2
-    }
-  ],
-  "B1": [
-    {
-      "question": "If it rains tomorrow, we ___ the picnic.",
-      "options": [
-        "will cancel",
-        "would have cancelled",
-        "had cancelled"
-      ],
-      "answer_index": 0
     },
     {
-      "question": "I have lived here ___ I left school.",
+      "question": "David ___ at home last night.",
       "options": [
-        "for",
-        "since",
-        "during"
-      ],
-      "answer_index": 1
-    },
-    {
-      "question": "The bike ___ yesterday while I was shopping.",
-      "options": [
-        "has stolen",
-        "is stealing",
-        "was stolen"
+        "were",
+        "is",
+        "was"
       ],
       "answer_index": 2
     },
     {
-      "question": "I'm used to ___ the bus every morning.",
+      "question": "Lucy ___ the station yesterday.",
       "options": [
-        "taking",
-        "take",
-        "took"
+        "visited",
+        "is visiting",
+        "visits"
       ],
       "answer_index": 0
     },
     {
-      "question": "She asked me where ___.",
+      "question": "Daniel is going ___ the market tomorrow.",
+      "options": [
+        "visited",
+        "visit",
+        "to visit"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Did Tom ___ your book?",
+      "options": [
+        "found",
+        "finds",
+        "find"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Ben is going ___ the cinema tomorrow.",
+      "options": [
+        "to visit",
+        "visit",
+        "visited"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The station was closed, ___ we went home.",
+      "options": [
+        "because",
+        "so",
+        "although"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I bought this bag two days ___.",
+      "options": [
+        "since",
+        "ago",
+        "last"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Ben wants ___ a new camera.",
+      "options": [
+        "buy",
+        "bought",
+        "to buy"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "You should ___ your wallet before leaving.",
+      "options": [
+        "checked",
+        "check",
+        "checking"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "This basket is not big ___ for all my things.",
+      "options": [
+        "enough",
+        "very",
+        "too"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Would you like ___ to the station with us?",
+      "options": [
+        "go",
+        "went",
+        "to go"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "How ___ bags do you have?",
+      "options": [
+        "much",
+        "any",
+        "many"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Anna wants ___ a new ticket.",
+      "options": [
+        "bought",
+        "to buy",
+        "buy"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I bought this key two days ___.",
+      "options": [
+        "last",
+        "since",
+        "ago"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Emma wants ___ a new camera.",
+      "options": [
+        "buy",
+        "to buy",
+        "bought"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Tom is going ___ the school tomorrow.",
+      "options": [
+        "visited",
+        "visit",
+        "to visit"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Did David ___ your phone?",
+      "options": [
+        "finds",
+        "found",
+        "find"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David is the ___ person in our class.",
+      "options": [
+        "taller",
+        "tallest",
+        "tall"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Did Jack ___ your key?",
+      "options": [
+        "found",
+        "find",
+        "finds"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Ben is going ___ the hospital tomorrow.",
+      "options": [
+        "visit",
+        "to visit",
+        "visited"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I bought this jacket two days ___.",
+      "options": [
+        "since",
+        "ago",
+        "last"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "This suitcase is not big ___ for all my things.",
+      "options": [
+        "very",
+        "too",
+        "enough"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Jack is going ___ the library tomorrow.",
+      "options": [
+        "to visit",
+        "visited",
+        "visit"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I bought this notebook two days ___.",
+      "options": [
+        "since",
+        "ago",
+        "last"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Sophie is the ___ person in our class.",
+      "options": [
+        "tallest",
+        "tall",
+        "taller"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Daniel wants ___ a new ticket.",
+      "options": [
+        "buy",
+        "to buy",
+        "bought"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel ___ at home last night.",
+      "options": [
+        "were",
+        "is",
+        "was"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Sophie is going ___ the museum tomorrow.",
+      "options": [
+        "visit",
+        "to visit",
+        "visited"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "You should ___ your bag before leaving.",
+      "options": [
+        "check",
+        "checking",
+        "checked"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "You should ___ your bottle before leaving.",
+      "options": [
+        "checked",
+        "check",
+        "checking"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "You should ___ your notebook before leaving.",
+      "options": [
+        "checking",
+        "checked",
+        "check"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The library was closed, ___ we went home.",
+      "options": [
+        "although",
+        "because",
+        "so"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy is going ___ the hospital tomorrow.",
+      "options": [
+        "to visit",
+        "visited",
+        "visit"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "We stayed at the airport ___ it was raining.",
+      "options": [
+        "or",
+        "but",
+        "because"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy wants ___ a new key.",
+      "options": [
+        "to buy",
+        "buy",
+        "bought"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie wants ___ a new key.",
+      "options": [
+        "bought",
+        "to buy",
+        "buy"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Anna is going ___ the hospital tomorrow.",
+      "options": [
+        "to visit",
+        "visit",
+        "visited"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Daniel wants ___ a new book.",
+      "options": [
+        "buy",
+        "to buy",
+        "bought"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Anna is going ___ the airport tomorrow.",
+      "options": [
+        "visit",
+        "visited",
+        "to visit"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Emma ___ at home last night.",
+      "options": [
+        "is",
+        "were",
+        "was"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Jack is going ___ the market tomorrow.",
+      "options": [
+        "visited",
+        "visit",
+        "to visit"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy ___ the museum yesterday.",
+      "options": [
+        "is visiting",
+        "visits",
+        "visited"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Daniel ___ the hospital yesterday.",
+      "options": [
+        "visits",
+        "is visiting",
+        "visited"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The museum was closed, ___ we went home.",
+      "options": [
+        "because",
+        "although",
+        "so"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David wants ___ a new bottle.",
+      "options": [
+        "buy",
+        "bought",
+        "to buy"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy ___ at home last night.",
+      "options": [
+        "were",
+        "is",
+        "was"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Daniel is the ___ person in our class.",
+      "options": [
+        "tall",
+        "tallest",
+        "taller"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Did Lucy ___ your bottle?",
+      "options": [
+        "find",
+        "finds",
+        "found"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom is going ___ the hospital tomorrow.",
+      "options": [
+        "to visit",
+        "visit",
+        "visited"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Would you like ___ to the park with us?",
+      "options": [
+        "to go",
+        "went",
+        "go"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I bought this ticket two days ___.",
+      "options": [
+        "last",
+        "ago",
+        "since"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "This bottle is ___ than that one.",
+      "options": [
+        "cheap",
+        "cheapest",
+        "cheaper"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Sophie usually gets up ___ than I do.",
+      "options": [
+        "earlier",
+        "early",
+        "earliest"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Anna enjoys ___ in the evening.",
+      "options": [
+        "reading",
+        "read",
+        "to reading"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Jack is the ___ person in our class.",
+      "options": [
+        "tallest",
+        "taller",
+        "tall"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie is going ___ the park tomorrow.",
+      "options": [
+        "visit",
+        "visited",
+        "to visit"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Did Ben ___ your bottle?",
+      "options": [
+        "finds",
+        "found",
+        "find"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Tom ___ at home last night.",
+      "options": [
+        "was",
+        "is",
+        "were"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The cinema was closed, ___ we went home.",
+      "options": [
+        "because",
+        "although",
+        "so"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Ben is going ___ the office tomorrow.",
+      "options": [
+        "visit",
+        "visited",
+        "to visit"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Did Tom ___ your bottle?",
+      "options": [
+        "finds",
+        "find",
+        "found"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel wants ___ a new phone.",
+      "options": [
+        "to buy",
+        "buy",
+        "bought"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Daniel is going ___ the cinema tomorrow.",
+      "options": [
+        "visit",
+        "to visit",
+        "visited"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The park was closed, ___ we went home.",
+      "options": [
+        "so",
+        "because",
+        "although"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Jack ___ the office yesterday.",
+      "options": [
+        "visited",
+        "visits",
+        "is visiting"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The office was closed, ___ we went home.",
+      "options": [
+        "because",
+        "so",
+        "although"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "David ___ the market yesterday.",
+      "options": [
+        "visits",
+        "is visiting",
+        "visited"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "You should ___ your camera before leaving.",
+      "options": [
+        "checked",
+        "check",
+        "checking"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Ben ___ at home last night.",
+      "options": [
+        "was",
+        "were",
+        "is"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Maria enjoys ___ in the evening.",
+      "options": [
+        "read",
+        "reading",
+        "to reading"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Did Maria ___ your book?",
+      "options": [
+        "finds",
+        "found",
+        "find"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Sophie ___ the school yesterday.",
+      "options": [
+        "visited",
+        "visits",
+        "is visiting"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie wants ___ a new bag.",
+      "options": [
+        "buy",
+        "to buy",
+        "bought"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "How ___ tickets do you have?",
+      "options": [
+        "any",
+        "many",
+        "much"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "You should ___ your book before leaving.",
+      "options": [
+        "check",
+        "checking",
+        "checked"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Would you like ___ to the library with us?",
+      "options": [
+        "to go",
+        "go",
+        "went"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Anna ___ at home last night.",
+      "options": [
+        "is",
+        "were",
+        "was"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Did Daniel ___ your camera?",
+      "options": [
+        "find",
+        "finds",
+        "found"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom is going ___ the library tomorrow.",
+      "options": [
+        "visit",
+        "visited",
+        "to visit"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Jack is going ___ the cinema tomorrow.",
+      "options": [
+        "visited",
+        "visit",
+        "to visit"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "This bag is ___ than that one.",
+      "options": [
+        "cheapest",
+        "cheaper",
+        "cheap"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Anna wants ___ a new wallet.",
+      "options": [
+        "bought",
+        "buy",
+        "to buy"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Emma is going ___ the cinema tomorrow.",
+      "options": [
+        "visited",
+        "to visit",
+        "visit"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Did David ___ your notebook?",
+      "options": [
+        "finds",
+        "find",
+        "found"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Ben is the ___ person in our class.",
+      "options": [
+        "tall",
+        "tallest",
+        "taller"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Emma is going ___ the school tomorrow.",
+      "options": [
+        "visited",
+        "to visit",
+        "visit"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "This drawer is not big ___ for all my things.",
+      "options": [
+        "enough",
+        "very",
+        "too"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Lucy ___ the hospital yesterday.",
+      "options": [
+        "visits",
+        "visited",
+        "is visiting"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "This jacket is ___ than that one.",
+      "options": [
+        "cheaper",
+        "cheapest",
+        "cheap"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Emma wants ___ a new phone.",
+      "options": [
+        "buy",
+        "bought",
+        "to buy"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Maria usually gets up ___ than I do.",
+      "options": [
+        "early",
+        "earlier",
+        "earliest"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Sophie ___ at home last night.",
+      "options": [
+        "were",
+        "was",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Did Lucy ___ your key?",
+      "options": [
+        "find",
+        "finds",
+        "found"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie wants ___ a new ticket.",
+      "options": [
+        "buy",
+        "to buy",
+        "bought"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Jack ___ the library yesterday.",
+      "options": [
+        "visited",
+        "visits",
+        "is visiting"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Daniel usually gets up ___ than I do.",
+      "options": [
+        "early",
+        "earliest",
+        "earlier"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Ben wants ___ a new key.",
+      "options": [
+        "bought",
+        "to buy",
+        "buy"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "David ___ the school yesterday.",
+      "options": [
+        "is visiting",
+        "visited",
+        "visits"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "David is going ___ the cinema tomorrow.",
+      "options": [
+        "visit",
+        "to visit",
+        "visited"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Emma enjoys ___ in the evening.",
+      "options": [
+        "read",
+        "reading",
+        "to reading"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Would you like ___ to the market with us?",
+      "options": [
+        "go",
+        "went",
+        "to go"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "This ticket is ___ than that one.",
+      "options": [
+        "cheapest",
+        "cheaper",
+        "cheap"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Did Emma ___ your camera?",
+      "options": [
+        "finds",
+        "find",
+        "found"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Emma usually gets up ___ than I do.",
+      "options": [
+        "earlier",
+        "earliest",
+        "early"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "This key is ___ than that one.",
+      "options": [
+        "cheapest",
+        "cheaper",
+        "cheap"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Tom wants ___ a new key.",
+      "options": [
+        "to buy",
+        "buy",
+        "bought"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Daniel enjoys ___ in the evening.",
+      "options": [
+        "reading",
+        "read",
+        "to reading"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "You should ___ your phone before leaving.",
+      "options": [
+        "checking",
+        "checked",
+        "check"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Did Ben ___ your notebook?",
+      "options": [
+        "finds",
+        "found",
+        "find"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "You should ___ your key before leaving.",
+      "options": [
+        "check",
+        "checked",
+        "checking"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Anna wants ___ a new bottle.",
+      "options": [
+        "buy",
+        "bought",
+        "to buy"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "There is not ___ water in this jug.",
+      "options": [
+        "many",
+        "a few",
+        "much"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Did Sophie ___ your bag?",
+      "options": [
+        "finds",
+        "found",
+        "find"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Did Anna ___ your key?",
+      "options": [
+        "found",
+        "find",
+        "finds"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Jack usually gets up ___ than I do.",
+      "options": [
+        "earliest",
+        "earlier",
+        "early"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I bought this bottle two days ___.",
+      "options": [
+        "ago",
+        "last",
+        "since"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben wants ___ a new bottle.",
+      "options": [
+        "buy",
+        "bought",
+        "to buy"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy is going ___ the museum tomorrow.",
+      "options": [
+        "visit",
+        "to visit",
+        "visited"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "This backpack is not big ___ for all my things.",
+      "options": [
+        "too",
+        "enough",
+        "very"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Sophie wants ___ a new phone.",
+      "options": [
+        "buy",
+        "bought",
+        "to buy"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy is going ___ the station tomorrow.",
+      "options": [
+        "visit",
+        "visited",
+        "to visit"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I bought this book two days ___.",
+      "options": [
+        "since",
+        "last",
+        "ago"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "We stayed at the market ___ it was raining.",
+      "options": [
+        "but",
+        "or",
+        "because"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Maria is the ___ person in our class.",
+      "options": [
+        "tallest",
+        "taller",
+        "tall"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Jack ___ the school yesterday.",
+      "options": [
+        "visits",
+        "is visiting",
+        "visited"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Daniel wants ___ a new bag.",
+      "options": [
+        "buy",
+        "to buy",
+        "bought"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Anna ___ the library yesterday.",
+      "options": [
+        "is visiting",
+        "visits",
+        "visited"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Would you like ___ to the school with us?",
+      "options": [
+        "to go",
+        "go",
+        "went"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "How ___ bottles do you have?",
+      "options": [
+        "any",
+        "many",
+        "much"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Tom usually gets up ___ than I do.",
+      "options": [
+        "earlier",
+        "earliest",
+        "early"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I bought this camera two days ___.",
+      "options": [
+        "last",
+        "since",
+        "ago"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Did Lucy ___ your ticket?",
+      "options": [
+        "find",
+        "found",
+        "finds"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Did Maria ___ your phone?",
+      "options": [
+        "find",
+        "found",
+        "finds"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Maria ___ the airport yesterday.",
+      "options": [
+        "visited",
+        "visits",
+        "is visiting"
+      ],
+      "answer_index": 0
+    }
+  ],
+  "B1": [
+    {
+      "question": "If I had more free time, I ___ the office more often.",
+      "options": [
+        "will visit",
+        "visited",
+        "would visit"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The woman ___ works at the hospital is my aunt.",
+      "options": [
+        "whom",
+        "who",
+        "whose"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Anna suggested ___ to the station.",
+      "options": [
+        "go",
+        "to going",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David suggested ___ to the school.",
+      "options": [
+        "to going",
+        "going",
+        "go"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "David apologised for ___ late.",
+      "options": [
+        "being",
+        "be",
+        "to be"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom suggested ___ to the market.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I could not find the bottle that I ___ the day before.",
+      "options": [
+        "had bought",
+        "buy",
+        "have buy"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom suggested ___ to the museum.",
+      "options": [
+        "go",
+        "to going",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Jack told me ___ the door open.",
+      "options": [
+        "to not leaving",
+        "not to leave",
+        "do not leave"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Although the market was crowded, we ___ to enjoy our visit.",
+      "options": [
+        "managed",
+        "were manage",
+        "manage"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "If Maria calls tonight, I ___ the news.",
+      "options": [
+        "will explain",
+        "would have explained",
+        "had explained"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie suggested ___ to the museum.",
+      "options": [
+        "go",
+        "to going",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Daniel suggested ___ to the airport.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David told me ___ the door open.",
+      "options": [
+        "not to leave",
+        "to not leaving",
+        "do not leave"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Maria suggested ___ to the park.",
+      "options": [
+        "go",
+        "going",
+        "to going"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I could not find the book that I ___ the day before.",
+      "options": [
+        "have buy",
+        "had bought",
+        "buy"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "If I had more free time, I ___ the station more often.",
+      "options": [
+        "would visit",
+        "visited",
+        "will visit"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Maria suggested ___ to the museum.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "You ___ bring your own book; we have plenty.",
+      "options": [
+        "do not have to",
+        "must not to",
+        "should not to"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom suggested ___ to the office.",
+      "options": [
+        "going",
+        "to going",
+        "go"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Daniel suggested ___ to the office.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "If Anna calls tonight, I ___ the news.",
+      "options": [
+        "had explained",
+        "would have explained",
+        "will explain"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Daniel has been working here ___ three years.",
+      "options": [
+        "since",
+        "during",
+        "for"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I will lend you my camera ___ you promise to return it.",
+      "options": [
+        "unless not",
+        "if",
+        "despite"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Emma asked me where ___.",
+      "options": [
+        "I lived",
+        "did I live",
+        "do I live"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Emma has not finished the assignment ___.",
+      "options": [
+        "ever",
+        "yet",
+        "since"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "David suggested ___ to the market.",
+      "options": [
+        "to going",
+        "going",
+        "go"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Anna suggested ___ to the library.",
+      "options": [
+        "going",
+        "to going",
+        "go"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Anna suggested ___ to the hospital.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David suggested ___ to the station.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Jack has not finished the assignment ___.",
+      "options": [
+        "since",
+        "ever",
+        "yet"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Ben suggested ___ to the library.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie suggested ___ to the school.",
+      "options": [
+        "go",
+        "to going",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy suggested ___ to the cinema.",
+      "options": [
+        "go",
+        "going",
+        "to going"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I could not find the jacket that I ___ the day before.",
+      "options": [
+        "buy",
+        "have buy",
+        "had bought"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Tom suggested ___ to the cinema.",
+      "options": [
+        "go",
+        "going",
+        "to going"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Lucy has been working here ___ three years.",
+      "options": [
+        "for",
+        "during",
+        "since"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben suggested ___ to the park.",
+      "options": [
+        "go",
+        "going",
+        "to going"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Emma has been working here ___ three years.",
+      "options": [
+        "during",
+        "for",
+        "since"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "If I had more free time, I ___ the park more often.",
+      "options": [
+        "visited",
+        "would visit",
+        "will visit"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "If Ben calls tonight, I ___ the news.",
+      "options": [
+        "would have explained",
+        "will explain",
+        "had explained"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Jack asked me where ___.",
       "options": [
         "did I live",
         "I lived",
@@ -158,54 +4883,2340 @@
       "answer_index": 1
     },
     {
-      "question": "We missed the bus, ___ we decided to walk.",
+      "question": "The woman ___ works at the cinema is my aunt.",
       "options": [
-        "although",
-        "unless",
-        "so"
+        "whose",
+        "whom",
+        "who"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The station ___ next month by the local council.",
+      "options": [
+        "will be renovating",
+        "will be renovated",
+        "will renovate"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Emma suggested ___ to the cinema.",
+      "options": [
+        "going",
+        "to going",
+        "go"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben speaks English ___ than I do.",
+      "options": [
+        "more fluent",
+        "most fluently",
+        "more fluently"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Although the library was crowded, we ___ to enjoy our visit.",
+      "options": [
+        "were manage",
+        "managed",
+        "manage"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I have known Daniel ___ we started school.",
+      "options": [
+        "for",
+        "since",
+        "during"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "If I had more free time, I ___ the market more often.",
+      "options": [
+        "will visit",
+        "would visit",
+        "visited"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Although the school was crowded, we ___ to enjoy our visit.",
+      "options": [
+        "managed",
+        "were manage",
+        "manage"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Jack suggested ___ to the school.",
+      "options": [
+        "go",
+        "to going",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Daniel asked me where ___.",
+      "options": [
+        "did I live",
+        "do I live",
+        "I lived"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Although the hospital was crowded, we ___ to enjoy our visit.",
+      "options": [
+        "manage",
+        "managed",
+        "were manage"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel suggested ___ to the museum.",
+      "options": [
+        "going",
+        "to going",
+        "go"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "If I had more free time, I ___ the airport more often.",
+      "options": [
+        "would visit",
+        "visited",
+        "will visit"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "If I had more free time, I ___ the cinema more often.",
+      "options": [
+        "visited",
+        "would visit",
+        "will visit"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Although the office was crowded, we ___ to enjoy our visit.",
+      "options": [
+        "managed",
+        "were manage",
+        "manage"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I will lend you my bag ___ you promise to return it.",
+      "options": [
+        "if",
+        "unless not",
+        "despite"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Jack suggested ___ to the cinema.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Emma suggested ___ to the hospital.",
+      "options": [
+        "go",
+        "going",
+        "to going"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The wallet ___ yesterday by a customer.",
+      "options": [
+        "returned",
+        "was returned",
+        "has returning"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "If I had more free time, I ___ the library more often.",
+      "options": [
+        "will visit",
+        "would visit",
+        "visited"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The park ___ next month by the local council.",
+      "options": [
+        "will renovate",
+        "will be renovated",
+        "will be renovating"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Emma suggested ___ to the market.",
+      "options": [
+        "go",
+        "going",
+        "to going"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "You ___ bring your own camera; we have plenty.",
+      "options": [
+        "must not to",
+        "do not have to",
+        "should not to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Anna told me ___ the door open.",
+      "options": [
+        "do not leave",
+        "to not leaving",
+        "not to leave"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "You ___ bring your own phone; we have plenty.",
+      "options": [
+        "must not to",
+        "do not have to",
+        "should not to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "If Jack calls tonight, I ___ the news.",
+      "options": [
+        "would have explained",
+        "will explain",
+        "had explained"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The woman ___ works at the park is my aunt.",
+      "options": [
+        "who",
+        "whose",
+        "whom"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Lucy suggested ___ to the park.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I am used to ___ early for work.",
+      "options": [
+        "get up",
+        "getting up",
+        "got up"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Lucy has not finished the assignment ___.",
+      "options": [
+        "ever",
+        "yet",
+        "since"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Anna has been working here ___ three years.",
+      "options": [
+        "since",
+        "for",
+        "during"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Maria suggested ___ to the school.",
+      "options": [
+        "to going",
+        "going",
+        "go"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The bottle ___ yesterday by a customer.",
+      "options": [
+        "has returning",
+        "returned",
+        "was returned"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I have known Lucy ___ we started school.",
+      "options": [
+        "since",
+        "during",
+        "for"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "If Lucy calls tonight, I ___ the news.",
+      "options": [
+        "would have explained",
+        "had explained",
+        "will explain"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Sophie suggested ___ to the library.",
+      "options": [
+        "go",
+        "to going",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Maria speaks English ___ than I do.",
+      "options": [
+        "more fluent",
+        "more fluently",
+        "most fluently"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The airport ___ next month by the local council.",
+      "options": [
+        "will renovate",
+        "will be renovating",
+        "will be renovated"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Sophie asked me where ___.",
+      "options": [
+        "do I live",
+        "I lived",
+        "did I live"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Jack has been working here ___ three years.",
+      "options": [
+        "during",
+        "for",
+        "since"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel suggested ___ to the school.",
+      "options": [
+        "to going",
+        "going",
+        "go"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I will lend you my wallet ___ you promise to return it.",
+      "options": [
+        "if",
+        "despite",
+        "unless not"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Daniel apologised for ___ late.",
+      "options": [
+        "to be",
+        "be",
+        "being"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Although the park was crowded, we ___ to enjoy our visit.",
+      "options": [
+        "managed",
+        "manage",
+        "were manage"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Daniel suggested ___ to the station.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Although the airport was crowded, we ___ to enjoy our visit.",
+      "options": [
+        "manage",
+        "managed",
+        "were manage"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I could not find the notebook that I ___ the day before.",
+      "options": [
+        "buy",
+        "have buy",
+        "had bought"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I have known Jack ___ we started school.",
+      "options": [
+        "during",
+        "since",
+        "for"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel told me ___ the door open.",
+      "options": [
+        "to not leaving",
+        "not to leave",
+        "do not leave"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The woman ___ works at the museum is my aunt.",
+      "options": [
+        "whose",
+        "who",
+        "whom"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The ticket ___ yesterday by a customer.",
+      "options": [
+        "returned",
+        "has returning",
+        "was returned"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Tom speaks English ___ than I do.",
+      "options": [
+        "more fluently",
+        "most fluently",
+        "more fluent"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "You ___ bring your own jacket; we have plenty.",
+      "options": [
+        "should not to",
+        "must not to",
+        "do not have to"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Daniel suggested ___ to the cinema.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I have known David ___ we started school.",
+      "options": [
+        "for",
+        "during",
+        "since"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The notebook ___ yesterday by a customer.",
+      "options": [
+        "has returning",
+        "returned",
+        "was returned"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "You ___ bring your own wallet; we have plenty.",
+      "options": [
+        "should not to",
+        "do not have to",
+        "must not to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel suggested ___ to the library.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben suggested ___ to the market.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Maria suggested ___ to the cinema.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Sophie suggested ___ to the hospital.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Maria suggested ___ to the market.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The book ___ yesterday by a customer.",
+      "options": [
+        "returned",
+        "was returned",
+        "has returning"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I will lend you my bottle ___ you promise to return it.",
+      "options": [
+        "if",
+        "unless not",
+        "despite"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom asked me where ___.",
+      "options": [
+        "do I live",
+        "I lived",
+        "did I live"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The library ___ next month by the local council.",
+      "options": [
+        "will be renovating",
+        "will be renovated",
+        "will renovate"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Emma speaks English ___ than I do.",
+      "options": [
+        "most fluently",
+        "more fluent",
+        "more fluently"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "If I had more free time, I ___ the school more often.",
+      "options": [
+        "would visit",
+        "will visit",
+        "visited"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I will lend you my key ___ you promise to return it.",
+      "options": [
+        "unless not",
+        "despite",
+        "if"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Emma suggested ___ to the park.",
+      "options": [
+        "to going",
+        "going",
+        "go"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Ben suggested ___ to the school.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Maria suggested ___ to the library.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The woman ___ works at the airport is my aunt.",
+      "options": [
+        "who",
+        "whose",
+        "whom"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "If I had more free time, I ___ the museum more often.",
+      "options": [
+        "would visit",
+        "visited",
+        "will visit"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The museum ___ next month by the local council.",
+      "options": [
+        "will be renovated",
+        "will be renovating",
+        "will renovate"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom suggested ___ to the airport.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie has been working here ___ three years.",
+      "options": [
+        "during",
+        "for",
+        "since"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Emma suggested ___ to the airport.",
+      "options": [
+        "to going",
+        "going",
+        "go"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Lucy suggested ___ to the airport.",
+      "options": [
+        "go",
+        "to going",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Tom suggested ___ to the school.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Daniel speaks English ___ than I do.",
+      "options": [
+        "more fluently",
+        "more fluent",
+        "most fluently"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie suggested ___ to the cinema.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy suggested ___ to the station.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Anna speaks English ___ than I do.",
+      "options": [
+        "most fluently",
+        "more fluent",
+        "more fluently"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Sophie has not finished the assignment ___.",
+      "options": [
+        "since",
+        "yet",
+        "ever"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I could not find the camera that I ___ the day before.",
+      "options": [
+        "had bought",
+        "have buy",
+        "buy"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The woman ___ works at the office is my aunt.",
+      "options": [
+        "whom",
+        "whose",
+        "who"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Jack apologised for ___ late.",
+      "options": [
+        "being",
+        "be",
+        "to be"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Lucy suggested ___ to the market.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Ben asked me where ___.",
+      "options": [
+        "do I live",
+        "I lived",
+        "did I live"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Tom suggested ___ to the library.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Jack suggested ___ to the hospital.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom has not finished the assignment ___.",
+      "options": [
+        "since",
+        "yet",
+        "ever"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "You ___ bring your own notebook; we have plenty.",
+      "options": [
+        "do not have to",
+        "should not to",
+        "must not to"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I could not find the phone that I ___ the day before.",
+      "options": [
+        "had bought",
+        "have buy",
+        "buy"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Anna suggested ___ to the museum.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I will lend you my ticket ___ you promise to return it.",
+      "options": [
+        "despite",
+        "unless not",
+        "if"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Sophie speaks English ___ than I do.",
+      "options": [
+        "more fluently",
+        "most fluently",
+        "more fluent"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The phone ___ yesterday by a customer.",
+      "options": [
+        "has returning",
+        "returned",
+        "was returned"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Anna asked me where ___.",
+      "options": [
+        "did I live",
+        "do I live",
+        "I lived"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Maria suggested ___ to the airport.",
+      "options": [
+        "go",
+        "going",
+        "to going"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Anna apologised for ___ late.",
+      "options": [
+        "being",
+        "be",
+        "to be"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I have known Anna ___ we started school.",
+      "options": [
+        "during",
+        "for",
+        "since"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The jacket ___ yesterday by a customer.",
+      "options": [
+        "was returned",
+        "returned",
+        "has returning"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie suggested ___ to the office.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom apologised for ___ late.",
+      "options": [
+        "be",
+        "to be",
+        "being"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "If Tom calls tonight, I ___ the news.",
+      "options": [
+        "will explain",
+        "would have explained",
+        "had explained"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "If David calls tonight, I ___ the news.",
+      "options": [
+        "had explained",
+        "will explain",
+        "would have explained"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I could not find the key that I ___ the day before.",
+      "options": [
+        "have buy",
+        "buy",
+        "had bought"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Ben suggested ___ to the office.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben apologised for ___ late.",
+      "options": [
+        "to be",
+        "be",
+        "being"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I will lend you my book ___ you promise to return it.",
+      "options": [
+        "if",
+        "despite",
+        "unless not"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom told me ___ the door open.",
+      "options": [
+        "not to leave",
+        "to not leaving",
+        "do not leave"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Daniel suggested ___ to the park.",
+      "options": [
+        "to going",
+        "going",
+        "go"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The woman ___ works at the market is my aunt.",
+      "options": [
+        "who",
+        "whom",
+        "whose"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "David suggested ___ to the park.",
+      "options": [
+        "going",
+        "to going",
+        "go"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I will lend you my phone ___ you promise to return it.",
+      "options": [
+        "unless not",
+        "despite",
+        "if"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The bag ___ yesterday by a customer.",
+      "options": [
+        "has returning",
+        "returned",
+        "was returned"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David has not finished the assignment ___.",
+      "options": [
+        "yet",
+        "since",
+        "ever"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Jack suggested ___ to the museum.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben told me ___ the door open.",
+      "options": [
+        "not to leave",
+        "do not leave",
+        "to not leaving"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Anna suggested ___ to the market.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy told me ___ the door open.",
+      "options": [
+        "do not leave",
+        "not to leave",
+        "to not leaving"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Lucy apologised for ___ late.",
+      "options": [
+        "be",
+        "being",
+        "to be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Ben has not finished the assignment ___.",
+      "options": [
+        "ever",
+        "since",
+        "yet"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Ben suggested ___ to the cinema.",
+      "options": [
+        "go",
+        "to going",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Tom suggested ___ to the park.",
+      "options": [
+        "go",
+        "to going",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy suggested ___ to the school.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "David has been working here ___ three years.",
+      "options": [
+        "for",
+        "since",
+        "during"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Anna suggested ___ to the airport.",
+      "options": [
+        "go",
+        "going",
+        "to going"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel has not finished the assignment ___.",
+      "options": [
+        "since",
+        "ever",
+        "yet"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Maria suggested ___ to the office.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy suggested ___ to the museum.",
+      "options": [
+        "go",
+        "going",
+        "to going"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The woman ___ works at the library is my aunt.",
+      "options": [
+        "who",
+        "whose",
+        "whom"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben suggested ___ to the airport.",
+      "options": [
+        "going",
+        "to going",
+        "go"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I have known Maria ___ we started school.",
+      "options": [
+        "for",
+        "since",
+        "during"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "If Daniel calls tonight, I ___ the news.",
+      "options": [
+        "would have explained",
+        "had explained",
+        "will explain"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I will lend you my notebook ___ you promise to return it.",
+      "options": [
+        "despite",
+        "if",
+        "unless not"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The hospital ___ next month by the local council.",
+      "options": [
+        "will be renovating",
+        "will renovate",
+        "will be renovated"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Jack suggested ___ to the office.",
+      "options": [
+        "to going",
+        "going",
+        "go"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Maria asked me where ___.",
+      "options": [
+        "did I live",
+        "I lived",
+        "do I live"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I have known Tom ___ we started school.",
+      "options": [
+        "since",
+        "for",
+        "during"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Lucy asked me where ___.",
+      "options": [
+        "I lived",
+        "did I live",
+        "do I live"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben suggested ___ to the museum.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy suggested ___ to the library.",
+      "options": [
+        "to going",
+        "going",
+        "go"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Although the station was crowded, we ___ to enjoy our visit.",
+      "options": [
+        "were manage",
+        "managed",
+        "manage"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Jack speaks English ___ than I do.",
+      "options": [
+        "more fluent",
+        "more fluently",
+        "most fluently"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "David suggested ___ to the cinema.",
+      "options": [
+        "to going",
+        "going",
+        "go"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The market ___ next month by the local council.",
+      "options": [
+        "will renovate",
+        "will be renovating",
+        "will be renovated"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The camera ___ yesterday by a customer.",
+      "options": [
+        "returned",
+        "has returning",
+        "was returned"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Jack suggested ___ to the station.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Tom has been working here ___ three years.",
+      "options": [
+        "during",
+        "since",
+        "for"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Jack suggested ___ to the library.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Maria has been working here ___ three years.",
+      "options": [
+        "for",
+        "during",
+        "since"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie suggested ___ to the market.",
+      "options": [
+        "to going",
+        "going",
+        "go"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Ben has been working here ___ three years.",
+      "options": [
+        "since",
+        "during",
+        "for"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I could not find the bag that I ___ the day before.",
+      "options": [
+        "buy",
+        "had bought",
+        "have buy"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Jack suggested ___ to the airport.",
+      "options": [
+        "going",
+        "to going",
+        "go"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Although the cinema was crowded, we ___ to enjoy our visit.",
+      "options": [
+        "manage",
+        "were manage",
+        "managed"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The woman ___ works at the school is my aunt.",
+      "options": [
+        "who",
+        "whom",
+        "whose"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Although the museum was crowded, we ___ to enjoy our visit.",
+      "options": [
+        "managed",
+        "manage",
+        "were manage"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I have known Ben ___ we started school.",
+      "options": [
+        "for",
+        "since",
+        "during"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "You ___ bring your own ticket; we have plenty.",
+      "options": [
+        "should not to",
+        "must not to",
+        "do not have to"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The key ___ yesterday by a customer.",
+      "options": [
+        "returned",
+        "has returning",
+        "was returned"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "If I had more free time, I ___ the hospital more often.",
+      "options": [
+        "visited",
+        "would visit",
+        "will visit"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Maria told me ___ the door open.",
+      "options": [
+        "to not leaving",
+        "not to leave",
+        "do not leave"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Anna has not finished the assignment ___.",
+      "options": [
+        "ever",
+        "since",
+        "yet"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I have known Sophie ___ we started school.",
+      "options": [
+        "during",
+        "for",
+        "since"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Sophie suggested ___ to the park.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben suggested ___ to the hospital.",
+      "options": [
+        "going",
+        "to going",
+        "go"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie told me ___ the door open.",
+      "options": [
+        "not to leave",
+        "to not leaving",
+        "do not leave"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Anna suggested ___ to the cinema.",
+      "options": [
+        "go",
+        "to going",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Anna suggested ___ to the park.",
+      "options": [
+        "to going",
+        "going",
+        "go"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "David suggested ___ to the hospital.",
+      "options": [
+        "go",
+        "to going",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Daniel suggested ___ to the market.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom suggested ___ to the hospital.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I will lend you my jacket ___ you promise to return it.",
+      "options": [
+        "if",
+        "despite",
+        "unless not"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The school ___ next month by the local council.",
+      "options": [
+        "will be renovated",
+        "will renovate",
+        "will be renovating"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Emma suggested ___ to the museum.",
+      "options": [
+        "go",
+        "going",
+        "to going"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Emma suggested ___ to the school.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Sophie suggested ___ to the station.",
+      "options": [
+        "to going",
+        "going",
+        "go"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The woman ___ works at the station is my aunt.",
+      "options": [
+        "whom",
+        "who",
+        "whose"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Maria suggested ___ to the station.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "If Sophie calls tonight, I ___ the news.",
+      "options": [
+        "will explain",
+        "had explained",
+        "would have explained"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Emma told me ___ the door open.",
+      "options": [
+        "do not leave",
+        "not to leave",
+        "to not leaving"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Sophie suggested ___ to the airport.",
+      "options": [
+        "to going",
+        "going",
+        "go"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "David suggested ___ to the airport.",
+      "options": [
+        "to going",
+        "go",
+        "going"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David suggested ___ to the library.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "David asked me where ___.",
+      "options": [
+        "I lived",
+        "did I live",
+        "do I live"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I have known Emma ___ we started school.",
+      "options": [
+        "during",
+        "for",
+        "since"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "You ___ bring your own bag; we have plenty.",
+      "options": [
+        "do not have to",
+        "should not to",
+        "must not to"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I could not find the wallet that I ___ the day before.",
+      "options": [
+        "have buy",
+        "had bought",
+        "buy"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Emma apologised for ___ late.",
+      "options": [
+        "to be",
+        "being",
+        "be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The cinema ___ next month by the local council.",
+      "options": [
+        "will renovate",
+        "will be renovated",
+        "will be renovating"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "David suggested ___ to the museum.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The office ___ next month by the local council.",
+      "options": [
+        "will be renovating",
+        "will be renovated",
+        "will renovate"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "David speaks English ___ than I do.",
+      "options": [
+        "more fluently",
+        "more fluent",
+        "most fluently"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Emma suggested ___ to the station.",
+      "options": [
+        "going",
+        "to going",
+        "go"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Emma suggested ___ to the office.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Jack suggested ___ to the park.",
+      "options": [
+        "going",
+        "go",
+        "to going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie apologised for ___ late.",
+      "options": [
+        "be",
+        "to be",
+        "being"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy speaks English ___ than I do.",
+      "options": [
+        "more fluently",
+        "more fluent",
+        "most fluently"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "You ___ bring your own bottle; we have plenty.",
+      "options": [
+        "do not have to",
+        "must not to",
+        "should not to"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Maria has not finished the assignment ___.",
+      "options": [
+        "yet",
+        "ever",
+        "since"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "You ___ bring your own key; we have plenty.",
+      "options": [
+        "must not to",
+        "do not have to",
+        "should not to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Maria apologised for ___ late.",
+      "options": [
+        "being",
+        "to be",
+        "be"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "If Emma calls tonight, I ___ the news.",
+      "options": [
+        "had explained",
+        "will explain",
+        "would have explained"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I could not find the ticket that I ___ the day before.",
+      "options": [
+        "buy",
+        "have buy",
+        "had bought"
       ],
       "answer_index": 2
     }
   ],
   "B2": [
     {
-      "question": "If I had read the instructions, I ___ that mistake yesterday.",
+      "question": "Rather than ___ the decision, Lucy accepted the outcome.",
       "options": [
-        "wouldn't have made",
-        "wouldn't make",
-        "didn't make"
-      ],
-      "answer_index": 0
-    },
-    {
-      "question": "I wish you ___ me about the delay yesterday.",
-      "options": [
-        "would tell",
-        "had told",
-        "tell"
+        "to questioning",
+        "questioning",
+        "questioned"
       ],
       "answer_index": 1
     },
     {
-      "question": "The proposal was rejected ___ its potential benefits.",
+      "question": "Sophie has difficulty ___ the technical instructions.",
       "options": [
-        "although",
-        "even though",
-        "despite"
+        "to understanding",
+        "understanding",
+        "understand"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The notebook, ___ owner could not be identified, was handed to the police.",
+      "options": [
+        "whom",
+        "which",
+        "whose"
       ],
       "answer_index": 2
     },
     {
-      "question": "By the time the next review takes place, the team ___ the trial.",
+      "question": "By the time the office opens tomorrow, the workers ___ the repairs.",
       "options": [
         "will have completed",
-        "had completed",
-        "would have completed"
+        "would have completed",
+        "had completed"
       ],
       "answer_index": 0
     },
     {
-      "question": "The report, ___ findings caused concern, was published on Friday.",
+      "question": "It was essential that Anna ___ present at the hearing.",
+      "options": [
+        "to be",
+        "be",
+        "being"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Were the school to close permanently, many people ___ affected.",
+      "options": [
+        "would be",
+        "had been",
+        "will have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "If Anna had checked the schedule, we ___ the appointment yesterday.",
+      "options": [
+        "will not miss",
+        "would not have missed",
+        "had not missed"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel was on the verge of ___ up when help arrived.",
+      "options": [
+        "give",
+        "giving",
+        "to give"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Anna spoke quietly for fear of ___ overheard.",
+      "options": [
+        "to be",
+        "be",
+        "being"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Ben spoke quietly for fear of ___ overheard.",
+      "options": [
+        "to be",
+        "being",
+        "be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Were the hospital to close permanently, many people ___ affected.",
+      "options": [
+        "would be",
+        "will have",
+        "had been"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "If Daniel had checked the schedule, we ___ the appointment yesterday.",
+      "options": [
+        "had not missed",
+        "would not have missed",
+        "will not miss"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Anna would rather you ___ the matter with anyone tomorrow.",
+      "options": [
+        "did not discuss",
+        "will not discuss",
+        "not discussing"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The key is believed ___ during the move last week.",
+      "options": [
+        "to have been damaged",
+        "having damaged",
+        "to damage"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "David had the bottle ___ by a professional.",
+      "options": [
+        "to repair",
+        "repairing",
+        "repaired"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Daniel objected to ___ treated unfairly.",
+      "options": [
+        "be",
+        "have been",
+        "being"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Maria denied ___ the confidential report before the meeting.",
+      "options": [
+        "to have read",
+        "having read",
+        "to reading"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Lucy is looking for a position in which previous experience ___ into account.",
+      "options": [
+        "takes",
+        "is taking",
+        "is taken"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Had Lucy been informed earlier, the problem ___.",
+      "options": [
+        "could have been avoided",
+        "can avoid",
+        "could have avoided"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "It was essential that David ___ present at the hearing.",
+      "options": [
+        "being",
+        "be",
+        "to be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Jack has difficulty ___ the technical instructions.",
+      "options": [
+        "understand",
+        "understanding",
+        "to understanding"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Lucy is unlikely ___ the deadline unless extra help is provided.",
+      "options": [
+        "meeting",
+        "to meet",
+        "meet"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The bag is believed ___ during the move last week.",
+      "options": [
+        "to damage",
+        "to have been damaged",
+        "having damaged"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Sophie is unlikely ___ the deadline unless extra help is provided.",
+      "options": [
+        "meet",
+        "meeting",
+        "to meet"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The phone is believed ___ during the move last week.",
+      "options": [
+        "to damage",
+        "to have been damaged",
+        "having damaged"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Despite ___ the school several times, I still get lost there.",
+      "options": [
+        "I have visited",
+        "to visit",
+        "having visited"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I wish Maria ___ me about the change yesterday.",
+      "options": [
+        "would tell",
+        "tells",
+        "had told"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The cinema will remain closed until the safety checks ___.",
+      "options": [
+        "will be completing",
+        "will have completed",
+        "have been completed"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The phone, ___ owner could not be identified, was handed to the police.",
+      "options": [
+        "whom",
+        "which",
+        "whose"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Rather than ___ the decision, Jack accepted the outcome.",
+      "options": [
+        "questioning",
+        "questioned",
+        "to questioning"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I wish Jack ___ me about the change yesterday.",
+      "options": [
+        "had told",
+        "would tell",
+        "tells"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben is looking for a position in which previous experience ___ into account.",
+      "options": [
+        "takes",
+        "is taking",
+        "is taken"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "By the time the cinema opens tomorrow, the workers ___ the repairs.",
+      "options": [
+        "will have completed",
+        "would have completed",
+        "had completed"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Lucy is not here. It is possible that they ___ already.",
+      "options": [
+        "might have left",
+        "might leaving",
+        "might to leave"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben is not here. It is possible that they ___ already.",
+      "options": [
+        "might to leave",
+        "might leaving",
+        "might have left"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Despite ___ the hospital several times, I still get lost there.",
+      "options": [
+        "I have visited",
+        "to visit",
+        "having visited"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Had Daniel been informed earlier, the problem ___.",
+      "options": [
+        "can avoid",
+        "could have avoided",
+        "could have been avoided"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The museum will remain closed until the safety checks ___.",
+      "options": [
+        "will have completed",
+        "will be completing",
+        "have been completed"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The manager insisted that Daniel ___ the document immediately.",
+      "options": [
+        "submit",
+        "submitting",
+        "to submit"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom has difficulty ___ the technical instructions.",
+      "options": [
+        "understanding",
+        "understand",
+        "to understanding"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Had Ben been informed earlier, the problem ___.",
+      "options": [
+        "can avoid",
+        "could have been avoided",
+        "could have avoided"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Tom is unlikely ___ the deadline unless extra help is provided.",
+      "options": [
+        "to meet",
+        "meet",
+        "meeting"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "David had the jacket ___ by a professional.",
+      "options": [
+        "to repair",
+        "repaired",
+        "repairing"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Jack was on the verge of ___ up when help arrived.",
+      "options": [
+        "to give",
+        "give",
+        "giving"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "By the time the airport opens tomorrow, the workers ___ the repairs.",
+      "options": [
+        "will have completed",
+        "would have completed",
+        "had completed"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Only after Ben explained the issue ___ understand its significance.",
+      "options": [
+        "we did",
+        "had we",
+        "did we"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Tom was on the verge of ___ up when help arrived.",
+      "options": [
+        "giving",
+        "give",
+        "to give"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Anna is unlikely ___ the deadline unless extra help is provided.",
+      "options": [
+        "meet",
+        "to meet",
+        "meeting"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Jack had the phone ___ by a professional.",
+      "options": [
+        "to repair",
+        "repaired",
+        "repairing"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Anna objected to ___ treated unfairly.",
+      "options": [
+        "be",
+        "being",
+        "have been"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Lucy denied ___ the confidential report before the meeting.",
+      "options": [
+        "to have read",
+        "to reading",
+        "having read"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The camera, ___ owner could not be identified, was handed to the police.",
       "options": [
         "which",
         "whose",
@@ -214,13 +7225,1786 @@
       "answer_index": 1
     },
     {
-      "question": "I didn't see Sam leave. He ___ through the side door earlier.",
+      "question": "Daniel is unlikely ___ the deadline unless extra help is provided.",
       "options": [
-        "might go",
-        "might be going",
-        "might have gone"
+        "meeting",
+        "meet",
+        "to meet"
       ],
       "answer_index": 2
+    },
+    {
+      "question": "Maria was on the verge of ___ up when help arrived.",
+      "options": [
+        "give",
+        "to give",
+        "giving"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Rather than ___ the decision, Anna accepted the outcome.",
+      "options": [
+        "questioning",
+        "questioned",
+        "to questioning"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Jack spoke quietly for fear of ___ overheard.",
+      "options": [
+        "to be",
+        "being",
+        "be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "David would rather you ___ the matter with anyone tomorrow.",
+      "options": [
+        "did not discuss",
+        "will not discuss",
+        "not discussing"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The manager insisted that Ben ___ the document immediately.",
+      "options": [
+        "submitting",
+        "to submit",
+        "submit"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The notebook is believed ___ during the move last week.",
+      "options": [
+        "to have been damaged",
+        "having damaged",
+        "to damage"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The station will remain closed until the safety checks ___.",
+      "options": [
+        "will have completed",
+        "have been completed",
+        "will be completing"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Emma is unlikely ___ the deadline unless extra help is provided.",
+      "options": [
+        "meeting",
+        "meet",
+        "to meet"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Had Maria been informed earlier, the problem ___.",
+      "options": [
+        "can avoid",
+        "could have been avoided",
+        "could have avoided"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "David has difficulty ___ the technical instructions.",
+      "options": [
+        "to understanding",
+        "understand",
+        "understanding"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The school will remain closed until the safety checks ___.",
+      "options": [
+        "will be completing",
+        "have been completed",
+        "will have completed"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Anna had the bag ___ by a professional.",
+      "options": [
+        "repairing",
+        "repaired",
+        "to repair"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "It was essential that Emma ___ present at the hearing.",
+      "options": [
+        "to be",
+        "being",
+        "be"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Jack admitted that the results ___ before publication.",
+      "options": [
+        "should have checking",
+        "should have check",
+        "should have been checked"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "By the time the market opens tomorrow, the workers ___ the repairs.",
+      "options": [
+        "would have completed",
+        "had completed",
+        "will have completed"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Despite ___ the station several times, I still get lost there.",
+      "options": [
+        "I have visited",
+        "having visited",
+        "to visit"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The bag needs ___ before it can be used safely.",
+      "options": [
+        "to have repairing",
+        "to repairing",
+        "to be repaired"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Not until Jack arrived ___ the meeting begin.",
+      "options": [
+        "had",
+        "did",
+        "was"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Maria would rather you ___ the matter with anyone tomorrow.",
+      "options": [
+        "will not discuss",
+        "did not discuss",
+        "not discussing"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Were the library to close permanently, many people ___ affected.",
+      "options": [
+        "had been",
+        "will have",
+        "would be"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The library will remain closed until the safety checks ___.",
+      "options": [
+        "will have completed",
+        "will be completing",
+        "have been completed"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Only after Emma explained the issue ___ understand its significance.",
+      "options": [
+        "had we",
+        "did we",
+        "we did"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Ben would rather you ___ the matter with anyone tomorrow.",
+      "options": [
+        "not discussing",
+        "did not discuss",
+        "will not discuss"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Despite ___ the library several times, I still get lost there.",
+      "options": [
+        "having visited",
+        "I have visited",
+        "to visit"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The airport will remain closed until the safety checks ___.",
+      "options": [
+        "will have completed",
+        "will be completing",
+        "have been completed"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Emma admitted that the results ___ before publication.",
+      "options": [
+        "should have been checked",
+        "should have checking",
+        "should have check"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "By the time the park opens tomorrow, the workers ___ the repairs.",
+      "options": [
+        "had completed",
+        "will have completed",
+        "would have completed"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Rather than ___ the decision, Ben accepted the outcome.",
+      "options": [
+        "questioned",
+        "to questioning",
+        "questioning"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Daniel would have attended the meeting if it ___ earlier.",
+      "options": [
+        "would announce",
+        "has announced",
+        "had been announced"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Maria objected to ___ treated unfairly.",
+      "options": [
+        "have been",
+        "be",
+        "being"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Ben would have attended the meeting if it ___ earlier.",
+      "options": [
+        "would announce",
+        "had been announced",
+        "has announced"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Tom would rather you ___ the matter with anyone tomorrow.",
+      "options": [
+        "will not discuss",
+        "not discussing",
+        "did not discuss"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Anna denied ___ the confidential report before the meeting.",
+      "options": [
+        "to reading",
+        "having read",
+        "to have read"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Only after David explained the issue ___ understand its significance.",
+      "options": [
+        "we did",
+        "did we",
+        "had we"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The camera needs ___ before it can be used safely.",
+      "options": [
+        "to be repaired",
+        "to have repairing",
+        "to repairing"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The key needs ___ before it can be used safely.",
+      "options": [
+        "to be repaired",
+        "to have repairing",
+        "to repairing"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Emma is not here. It is possible that they ___ already.",
+      "options": [
+        "might leaving",
+        "might have left",
+        "might to leave"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I wish Tom ___ me about the change yesterday.",
+      "options": [
+        "would tell",
+        "tells",
+        "had told"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "It was essential that Maria ___ present at the hearing.",
+      "options": [
+        "being",
+        "be",
+        "to be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "David was on the verge of ___ up when help arrived.",
+      "options": [
+        "to give",
+        "give",
+        "giving"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Jack is not here. It is possible that they ___ already.",
+      "options": [
+        "might have left",
+        "might to leave",
+        "might leaving"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Rather than ___ the decision, Sophie accepted the outcome.",
+      "options": [
+        "to questioning",
+        "questioning",
+        "questioned"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Had Tom been informed earlier, the problem ___.",
+      "options": [
+        "could have avoided",
+        "could have been avoided",
+        "can avoid"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Jack objected to ___ treated unfairly.",
+      "options": [
+        "be",
+        "have been",
+        "being"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy admitted that the results ___ before publication.",
+      "options": [
+        "should have checking",
+        "should have been checked",
+        "should have check"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The bottle, ___ owner could not be identified, was handed to the police.",
+      "options": [
+        "which",
+        "whom",
+        "whose"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Daniel is not here. It is possible that they ___ already.",
+      "options": [
+        "might to leave",
+        "might have left",
+        "might leaving"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The manager insisted that Lucy ___ the document immediately.",
+      "options": [
+        "submit",
+        "submitting",
+        "to submit"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "It was essential that Jack ___ present at the hearing.",
+      "options": [
+        "be",
+        "to be",
+        "being"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I wish Anna ___ me about the change yesterday.",
+      "options": [
+        "tells",
+        "had told",
+        "would tell"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Ben denied ___ the confidential report before the meeting.",
+      "options": [
+        "having read",
+        "to have read",
+        "to reading"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Emma spoke quietly for fear of ___ overheard.",
+      "options": [
+        "be",
+        "being",
+        "to be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Anna is looking for a position in which previous experience ___ into account.",
+      "options": [
+        "is taken",
+        "is taking",
+        "takes"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Only after Lucy explained the issue ___ understand its significance.",
+      "options": [
+        "did we",
+        "we did",
+        "had we"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Not until Anna arrived ___ the meeting begin.",
+      "options": [
+        "did",
+        "was",
+        "had"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I wish Daniel ___ me about the change yesterday.",
+      "options": [
+        "tells",
+        "would tell",
+        "had told"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The wallet, ___ owner could not be identified, was handed to the police.",
+      "options": [
+        "which",
+        "whose",
+        "whom"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The phone needs ___ before it can be used safely.",
+      "options": [
+        "to be repaired",
+        "to repairing",
+        "to have repairing"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Emma objected to ___ treated unfairly.",
+      "options": [
+        "have been",
+        "being",
+        "be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The book, ___ owner could not be identified, was handed to the police.",
+      "options": [
+        "whom",
+        "which",
+        "whose"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Had Jack been informed earlier, the problem ___.",
+      "options": [
+        "could have avoided",
+        "could have been avoided",
+        "can avoid"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Were the museum to close permanently, many people ___ affected.",
+      "options": [
+        "would be",
+        "will have",
+        "had been"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The jacket is believed ___ during the move last week.",
+      "options": [
+        "having damaged",
+        "to have been damaged",
+        "to damage"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel has difficulty ___ the technical instructions.",
+      "options": [
+        "understanding",
+        "to understanding",
+        "understand"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom is not here. It is possible that they ___ already.",
+      "options": [
+        "might leaving",
+        "might have left",
+        "might to leave"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Were the cinema to close permanently, many people ___ affected.",
+      "options": [
+        "would be",
+        "will have",
+        "had been"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "If Emma had checked the schedule, we ___ the appointment yesterday.",
+      "options": [
+        "will not miss",
+        "had not missed",
+        "would not have missed"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The manager insisted that Sophie ___ the document immediately.",
+      "options": [
+        "submitting",
+        "to submit",
+        "submit"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Emma is looking for a position in which previous experience ___ into account.",
+      "options": [
+        "is taken",
+        "takes",
+        "is taking"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Were the office to close permanently, many people ___ affected.",
+      "options": [
+        "will have",
+        "would be",
+        "had been"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Not until Lucy arrived ___ the meeting begin.",
+      "options": [
+        "was",
+        "did",
+        "had"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Rather than ___ the decision, Emma accepted the outcome.",
+      "options": [
+        "to questioning",
+        "questioning",
+        "questioned"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The key, ___ owner could not be identified, was handed to the police.",
+      "options": [
+        "whom",
+        "which",
+        "whose"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Anna admitted that the results ___ before publication.",
+      "options": [
+        "should have been checked",
+        "should have checking",
+        "should have check"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "By the time the library opens tomorrow, the workers ___ the repairs.",
+      "options": [
+        "will have completed",
+        "would have completed",
+        "had completed"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Lucy was on the verge of ___ up when help arrived.",
+      "options": [
+        "giving",
+        "give",
+        "to give"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I wish Emma ___ me about the change yesterday.",
+      "options": [
+        "tells",
+        "had told",
+        "would tell"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Were the airport to close permanently, many people ___ affected.",
+      "options": [
+        "had been",
+        "will have",
+        "would be"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The manager insisted that Maria ___ the document immediately.",
+      "options": [
+        "submit",
+        "to submit",
+        "submitting"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The manager insisted that Tom ___ the document immediately.",
+      "options": [
+        "to submit",
+        "submit",
+        "submitting"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Ben admitted that the results ___ before publication.",
+      "options": [
+        "should have check",
+        "should have checking",
+        "should have been checked"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "By the time the station opens tomorrow, the workers ___ the repairs.",
+      "options": [
+        "had completed",
+        "would have completed",
+        "will have completed"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "If Tom had checked the schedule, we ___ the appointment yesterday.",
+      "options": [
+        "would not have missed",
+        "will not miss",
+        "had not missed"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Despite ___ the cinema several times, I still get lost there.",
+      "options": [
+        "having visited",
+        "to visit",
+        "I have visited"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "David would have attended the meeting if it ___ earlier.",
+      "options": [
+        "had been announced",
+        "has announced",
+        "would announce"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Had Emma been informed earlier, the problem ___.",
+      "options": [
+        "can avoid",
+        "could have been avoided",
+        "could have avoided"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Maria is not here. It is possible that they ___ already.",
+      "options": [
+        "might have left",
+        "might leaving",
+        "might to leave"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Were the market to close permanently, many people ___ affected.",
+      "options": [
+        "had been",
+        "would be",
+        "will have"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Had Sophie been informed earlier, the problem ___.",
+      "options": [
+        "could have been avoided",
+        "could have avoided",
+        "can avoid"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben objected to ___ treated unfairly.",
+      "options": [
+        "have been",
+        "being",
+        "be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Not until Emma arrived ___ the meeting begin.",
+      "options": [
+        "had",
+        "was",
+        "did"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Jack is looking for a position in which previous experience ___ into account.",
+      "options": [
+        "takes",
+        "is taken",
+        "is taking"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "If Jack had checked the schedule, we ___ the appointment yesterday.",
+      "options": [
+        "would not have missed",
+        "will not miss",
+        "had not missed"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Maria has difficulty ___ the technical instructions.",
+      "options": [
+        "understanding",
+        "understand",
+        "to understanding"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "By the time the museum opens tomorrow, the workers ___ the repairs.",
+      "options": [
+        "had completed",
+        "would have completed",
+        "will have completed"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Maria admitted that the results ___ before publication.",
+      "options": [
+        "should have check",
+        "should have checking",
+        "should have been checked"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy had the jacket ___ by a professional.",
+      "options": [
+        "repaired",
+        "repairing",
+        "to repair"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "It was essential that Sophie ___ present at the hearing.",
+      "options": [
+        "being",
+        "be",
+        "to be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Not until Daniel arrived ___ the meeting begin.",
+      "options": [
+        "did",
+        "had",
+        "was"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "By the time the hospital opens tomorrow, the workers ___ the repairs.",
+      "options": [
+        "will have completed",
+        "would have completed",
+        "had completed"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Daniel would rather you ___ the matter with anyone tomorrow.",
+      "options": [
+        "will not discuss",
+        "not discussing",
+        "did not discuss"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I wish David ___ me about the change yesterday.",
+      "options": [
+        "would tell",
+        "tells",
+        "had told"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Not until David arrived ___ the meeting begin.",
+      "options": [
+        "was",
+        "had",
+        "did"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Emma was on the verge of ___ up when help arrived.",
+      "options": [
+        "to give",
+        "giving",
+        "give"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The book needs ___ before it can be used safely.",
+      "options": [
+        "to be repaired",
+        "to have repairing",
+        "to repairing"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "David objected to ___ treated unfairly.",
+      "options": [
+        "have been",
+        "being",
+        "be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Jack would have attended the meeting if it ___ earlier.",
+      "options": [
+        "had been announced",
+        "has announced",
+        "would announce"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The manager insisted that Anna ___ the document immediately.",
+      "options": [
+        "submit",
+        "to submit",
+        "submitting"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie admitted that the results ___ before publication.",
+      "options": [
+        "should have check",
+        "should have checking",
+        "should have been checked"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Sophie would have attended the meeting if it ___ earlier.",
+      "options": [
+        "has announced",
+        "would announce",
+        "had been announced"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The notebook needs ___ before it can be used safely.",
+      "options": [
+        "to repairing",
+        "to have repairing",
+        "to be repaired"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "If David had checked the schedule, we ___ the appointment yesterday.",
+      "options": [
+        "had not missed",
+        "will not miss",
+        "would not have missed"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Tom denied ___ the confidential report before the meeting.",
+      "options": [
+        "to have read",
+        "having read",
+        "to reading"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Jack had the key ___ by a professional.",
+      "options": [
+        "repairing",
+        "to repair",
+        "repaired"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David admitted that the results ___ before publication.",
+      "options": [
+        "should have check",
+        "should have checking",
+        "should have been checked"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "I wish Sophie ___ me about the change yesterday.",
+      "options": [
+        "had told",
+        "tells",
+        "would tell"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Only after Tom explained the issue ___ understand its significance.",
+      "options": [
+        "had we",
+        "did we",
+        "we did"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Despite ___ the park several times, I still get lost there.",
+      "options": [
+        "having visited",
+        "to visit",
+        "I have visited"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The manager insisted that David ___ the document immediately.",
+      "options": [
+        "submit",
+        "to submit",
+        "submitting"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Only after Jack explained the issue ___ understand its significance.",
+      "options": [
+        "had we",
+        "we did",
+        "did we"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Anna has difficulty ___ the technical instructions.",
+      "options": [
+        "understand",
+        "understanding",
+        "to understanding"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Were the park to close permanently, many people ___ affected.",
+      "options": [
+        "would be",
+        "will have",
+        "had been"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Had Anna been informed earlier, the problem ___.",
+      "options": [
+        "could have been avoided",
+        "can avoid",
+        "could have avoided"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Only after Daniel explained the issue ___ understand its significance.",
+      "options": [
+        "did we",
+        "had we",
+        "we did"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The bottle is believed ___ during the move last week.",
+      "options": [
+        "to damage",
+        "having damaged",
+        "to have been damaged"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "If Ben had checked the schedule, we ___ the appointment yesterday.",
+      "options": [
+        "will not miss",
+        "had not missed",
+        "would not have missed"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Emma denied ___ the confidential report before the meeting.",
+      "options": [
+        "having read",
+        "to reading",
+        "to have read"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Only after Maria explained the issue ___ understand its significance.",
+      "options": [
+        "did we",
+        "had we",
+        "we did"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "It was essential that Ben ___ present at the hearing.",
+      "options": [
+        "to be",
+        "being",
+        "be"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "If Lucy had checked the schedule, we ___ the appointment yesterday.",
+      "options": [
+        "would not have missed",
+        "will not miss",
+        "had not missed"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The jacket, ___ owner could not be identified, was handed to the police.",
+      "options": [
+        "whose",
+        "which",
+        "whom"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Maria is looking for a position in which previous experience ___ into account.",
+      "options": [
+        "is taking",
+        "takes",
+        "is taken"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "If Maria had checked the schedule, we ___ the appointment yesterday.",
+      "options": [
+        "will not miss",
+        "would not have missed",
+        "had not missed"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The manager insisted that Jack ___ the document immediately.",
+      "options": [
+        "submit",
+        "to submit",
+        "submitting"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Rather than ___ the decision, Tom accepted the outcome.",
+      "options": [
+        "questioned",
+        "to questioning",
+        "questioning"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The jacket needs ___ before it can be used safely.",
+      "options": [
+        "to be repaired",
+        "to have repairing",
+        "to repairing"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Tom admitted that the results ___ before publication.",
+      "options": [
+        "should have check",
+        "should have been checked",
+        "should have checking"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "I wish Lucy ___ me about the change yesterday.",
+      "options": [
+        "had told",
+        "would tell",
+        "tells"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Maria spoke quietly for fear of ___ overheard.",
+      "options": [
+        "to be",
+        "being",
+        "be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Not until Sophie arrived ___ the meeting begin.",
+      "options": [
+        "was",
+        "did",
+        "had"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Despite ___ the market several times, I still get lost there.",
+      "options": [
+        "I have visited",
+        "to visit",
+        "having visited"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Anna would have attended the meeting if it ___ earlier.",
+      "options": [
+        "had been announced",
+        "has announced",
+        "would announce"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "David denied ___ the confidential report before the meeting.",
+      "options": [
+        "to reading",
+        "having read",
+        "to have read"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Lucy has difficulty ___ the technical instructions.",
+      "options": [
+        "understand",
+        "to understanding",
+        "understanding"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Emma would rather you ___ the matter with anyone tomorrow.",
+      "options": [
+        "will not discuss",
+        "not discussing",
+        "did not discuss"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy spoke quietly for fear of ___ overheard.",
+      "options": [
+        "be",
+        "being",
+        "to be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Rather than ___ the decision, Maria accepted the outcome.",
+      "options": [
+        "questioned",
+        "to questioning",
+        "questioning"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "David is not here. It is possible that they ___ already.",
+      "options": [
+        "might leaving",
+        "might to leave",
+        "might have left"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Anna is not here. It is possible that they ___ already.",
+      "options": [
+        "might have left",
+        "might to leave",
+        "might leaving"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "David is unlikely ___ the deadline unless extra help is provided.",
+      "options": [
+        "meet",
+        "meeting",
+        "to meet"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Not until Tom arrived ___ the meeting begin.",
+      "options": [
+        "had",
+        "was",
+        "did"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Ben is unlikely ___ the deadline unless extra help is provided.",
+      "options": [
+        "to meet",
+        "meet",
+        "meeting"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The bottle needs ___ before it can be used safely.",
+      "options": [
+        "to repairing",
+        "to have repairing",
+        "to be repaired"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The ticket, ___ owner could not be identified, was handed to the police.",
+      "options": [
+        "which",
+        "whose",
+        "whom"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Sophie was on the verge of ___ up when help arrived.",
+      "options": [
+        "to give",
+        "give",
+        "giving"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Jack is unlikely ___ the deadline unless extra help is provided.",
+      "options": [
+        "meet",
+        "meeting",
+        "to meet"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The ticket is believed ___ during the move last week.",
+      "options": [
+        "having damaged",
+        "to have been damaged",
+        "to damage"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Sophie is looking for a position in which previous experience ___ into account.",
+      "options": [
+        "is taking",
+        "is taken",
+        "takes"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The office will remain closed until the safety checks ___.",
+      "options": [
+        "will be completing",
+        "have been completed",
+        "will have completed"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "It was essential that Daniel ___ present at the hearing.",
+      "options": [
+        "be",
+        "being",
+        "to be"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The ticket needs ___ before it can be used safely.",
+      "options": [
+        "to have repairing",
+        "to repairing",
+        "to be repaired"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Only after Anna explained the issue ___ understand its significance.",
+      "options": [
+        "did we",
+        "had we",
+        "we did"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Had David been informed earlier, the problem ___.",
+      "options": [
+        "could have avoided",
+        "can avoid",
+        "could have been avoided"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Anna was on the verge of ___ up when help arrived.",
+      "options": [
+        "giving",
+        "to give",
+        "give"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Ben had the key ___ by a professional.",
+      "options": [
+        "repairing",
+        "repaired",
+        "to repair"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Maria had the wallet ___ by a professional.",
+      "options": [
+        "repaired",
+        "to repair",
+        "repairing"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "By the time the school opens tomorrow, the workers ___ the repairs.",
+      "options": [
+        "will have completed",
+        "had completed",
+        "would have completed"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The camera is believed ___ during the move last week.",
+      "options": [
+        "to have been damaged",
+        "to damage",
+        "having damaged"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Despite ___ the airport several times, I still get lost there.",
+      "options": [
+        "I have visited",
+        "having visited",
+        "to visit"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Sophie objected to ___ treated unfairly.",
+      "options": [
+        "be",
+        "being",
+        "have been"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "It was essential that Tom ___ present at the hearing.",
+      "options": [
+        "be",
+        "to be",
+        "being"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The book is believed ___ during the move last week.",
+      "options": [
+        "having damaged",
+        "to damage",
+        "to have been damaged"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The market will remain closed until the safety checks ___.",
+      "options": [
+        "will be completing",
+        "have been completed",
+        "will have completed"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "The manager insisted that Emma ___ the document immediately.",
+      "options": [
+        "submit",
+        "to submit",
+        "submitting"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "David is looking for a position in which previous experience ___ into account.",
+      "options": [
+        "takes",
+        "is taking",
+        "is taken"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Lucy would have attended the meeting if it ___ earlier.",
+      "options": [
+        "would announce",
+        "has announced",
+        "had been announced"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Tom spoke quietly for fear of ___ overheard.",
+      "options": [
+        "be",
+        "to be",
+        "being"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "If Sophie had checked the schedule, we ___ the appointment yesterday.",
+      "options": [
+        "will not miss",
+        "had not missed",
+        "would not have missed"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Not until Ben arrived ___ the meeting begin.",
+      "options": [
+        "was",
+        "did",
+        "had"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel is looking for a position in which previous experience ___ into account.",
+      "options": [
+        "is taken",
+        "is taking",
+        "takes"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "I wish Ben ___ me about the change yesterday.",
+      "options": [
+        "had told",
+        "tells",
+        "would tell"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie denied ___ the confidential report before the meeting.",
+      "options": [
+        "having read",
+        "to reading",
+        "to have read"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Emma would have attended the meeting if it ___ earlier.",
+      "options": [
+        "has announced",
+        "had been announced",
+        "would announce"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Despite ___ the office several times, I still get lost there.",
+      "options": [
+        "having visited",
+        "to visit",
+        "I have visited"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Rather than ___ the decision, Daniel accepted the outcome.",
+      "options": [
+        "questioned",
+        "questioning",
+        "to questioning"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel spoke quietly for fear of ___ overheard.",
+      "options": [
+        "be",
+        "being",
+        "to be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Tom objected to ___ treated unfairly.",
+      "options": [
+        "being",
+        "be",
+        "have been"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "David had the bag ___ by a professional.",
+      "options": [
+        "repaired",
+        "repairing",
+        "to repair"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "The bag, ___ owner could not be identified, was handed to the police.",
+      "options": [
+        "whom",
+        "which",
+        "whose"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "The hospital will remain closed until the safety checks ___.",
+      "options": [
+        "will have completed",
+        "have been completed",
+        "will be completing"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Sophie spoke quietly for fear of ___ overheard.",
+      "options": [
+        "being",
+        "be",
+        "to be"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Maria would have attended the meeting if it ___ earlier.",
+      "options": [
+        "has announced",
+        "had been announced",
+        "would announce"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Daniel denied ___ the confidential report before the meeting.",
+      "options": [
+        "to reading",
+        "to have read",
+        "having read"
+      ],
+      "answer_index": 2
+    },
+    {
+      "question": "Sophie would rather you ___ the matter with anyone tomorrow.",
+      "options": [
+        "did not discuss",
+        "not discussing",
+        "will not discuss"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Emma has difficulty ___ the technical instructions.",
+      "options": [
+        "understand",
+        "understanding",
+        "to understanding"
+      ],
+      "answer_index": 1
+    },
+    {
+      "question": "Lucy would rather you ___ the matter with anyone tomorrow.",
+      "options": [
+        "did not discuss",
+        "not discussing",
+        "will not discuss"
+      ],
+      "answer_index": 0
+    },
+    {
+      "question": "Sophie is not here. It is possible that they ___ already.",
+      "options": [
+        "might leaving",
+        "might have left",
+        "might to leave"
+      ],
+      "answer_index": 1
     }
   ]
 }

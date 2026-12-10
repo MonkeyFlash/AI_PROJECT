@@ -144,6 +144,121 @@ def _load_exercise_bank() -> dict[str, list[dict[str, Any]]]:
     return bank
 
 
+def recent_quiz_items(history: list[dict[str, str]]) -> list[dict[str, Any]]:
+    bank = _load_exercise_bank()
+    by_id = {item["exercise_id"]: item for pool in bank.values() for item in pool}
+    for turn in reversed(history):
+        if turn["role"] != "assistant":
+            continue
+        content = turn["content"]
+        ids = re.findall(r"^(?:\d+[.)]\s+)?((?:A1|A2|B1|B2)_\d+)\.\s+", content, re.M)
+        if ids and all(key in by_id for key in ids):
+            return [by_id[key] for key in ids]
+        # Đề từ nút giao bài ở tab cũ chỉ có số thứ tự. So cả câu và các lựa chọn.
+        if content.startswith("Bài tập "):
+            pool = bank.get(content.split()[2], [])
+            found = []
+            for block in re.split(r"^\d+\. ", content, flags=re.M)[1:]:
+                for item in pool:
+                    lines = [item["question"]] + [
+                        f"{_option_label(i)}. {opt}" for i, opt in enumerate(item["options"])
+                    ]
+                    if block.strip() == "\n".join(lines):
+                        found.append(item)
+                        break
+            if found:
+                return found
+    return []
+
+
+def review_current_quiz(selections):
+    """Đối chiếu lựa chọn với đề gốc. Xem lại nhiều lần chỉ đọc kết quả."""
+    if not isinstance(selections, list) or not 1 <= len(selections) <= QUIZ_SIZE:
+        return "Chưa đọc được đề đang mở."
+    lines = []
+    answered = correct = 0
+    for i, row in enumerate(selections, 1):
+        if not isinstance(row, dict) or not isinstance(row.get("id"), str):
+            return "Mã câu hỏi không hợp lệ."
+        choice = row.get("choice")
+        if choice is None:
+            lines.append(f"Câu {i}: chưa chọn.")
+            continue
+        if not isinstance(choice, str) or choice not in OPTION_LABELS:
+            return f"Lựa chọn ở câu {i} không hợp lệ."
+        result = check_answer(row["id"], choice)
+        if not result["ok"]:
+            return result["error"]
+        answered += 1
+        correct += int(result["is_correct"])
+        verdict = "Đúng." if result["is_correct"] else f"Sai. Đáp án đúng: {result['correct_answer']}."
+        lines.append(f"Câu {i}: {result['question']} — Bạn chọn {result['user_answer']}. {verdict}")
+    if not answered:
+        return "Bạn chưa chọn đáp án nào. Hãy chọn đáp án ngay trên đề vừa giao rồi nhắn xem lại bài."
+    return "\n".join([f"Bạn đã làm {answered}/{len(selections)} câu, đúng {correct}/{answered} câu đã làm.", *lines])
+
+
+def recent_quiz_answers(history: list[dict[str, str]]) -> str | None:
+    items = recent_quiz_items(history)
+    if not items:
+        return None
+    lines = ["Đáp án bài vừa giao:"]
+    for number, item in enumerate(items, 1):
+        index = item["answer_index"]
+        lines.append(f"{number}. {_option_label(index)}. {item['options'][index]}")
+    return "\n".join(lines)
+
+
+def invalid_quiz_positions(items, choices):
+    return [i for i, (item, choice) in enumerate(zip(items, choices))
+            if choice not in OPTION_LABELS[:len(item["options"])]]
+
+
+def merge_quiz_correction(items, choices, previous_reply):
+    # Dùng lại các lựa chọn đã nhận nếu học sinh chỉ sửa những câu được hỏi.
+    if not previous_reply.startswith("Lựa chọn đã nhận: "):
+        return choices
+    original = previous_reply.splitlines()[0].removeprefix("Lựa chọn đã nhận: ").split()
+    if len(original) != len(items):
+        return choices
+    pending = invalid_quiz_positions(items, original)
+    if len(choices) == len(pending):
+        for pos, value in zip(pending, choices):
+            original[pos] = value
+        return original
+    return choices
+
+
+def grade_quiz_choices(items, choices, user):
+    if len(choices) != len(items):
+        return (f"Bài vừa giao có {len(items)} câu, bạn đã gửi {len(choices)} lựa chọn. "
+                f"Hãy gửi đủ {len(items)} đáp án theo thứ tự trong một tin nhắn.")
+    pending = invalid_quiz_positions(items, choices)
+    if pending:
+        lines = ["Lựa chọn đã nhận: " + " ".join(choices)]
+        for pos in pending:
+            valid = "/".join(OPTION_LABELS[:len(items[pos]["options"])])
+            lines.append(f"Câu {pos + 1}: bạn chọn {choices[pos]}, câu này chỉ có {valid}.")
+        lines.append("Bạn chỉ cần gửi lại lựa chọn cho câu cần sửa theo thứ tự trên.")
+        return "\n".join(lines)
+    lines = []
+    score = 0
+    saved = True
+    for number, (item, choice) in enumerate(zip(items, choices), 1):
+        result = check_answer(item["exercise_id"], choice, user=user)
+        if not result["ok"]:
+            lines.append(f"Câu {number}: {result['error']}")
+            continue
+        score += int(result["is_correct"])
+        verdict = "đúng" if result["is_correct"] else f"sai, đáp án đúng là {result['correct_answer']}"
+        lines.append(f"Câu {number}: {choice} — {verdict}.")
+        saved = saved and result["history_saved"]
+    lines.append(f"Kết quả: {score}/{len(items)} câu đúng.")
+    if user and not saved:
+        lines.append("Một số kết quả chưa được lưu vào lịch sử.")
+    return "\n".join(lines)
+
+
 def _find_exercise_by_id(exercise_id: str) -> dict[str, Any] | None:
     """Tìm đúng 1 câu hỏi trong exercises.json theo mã exercise_id (VD: A2_1)."""
     target_id = exercise_id.strip().upper()
@@ -313,7 +428,17 @@ def get_user_level(user: dict[str, Any] | None = None) -> dict[str, Any]:
 
 # ================= TOOL 3: GENERATE_EXERCISE =================
 
-def generate_exercise(level: str, count: int = 3) -> dict[str, Any]:
+QUIZ_SIZE = 10
+
+
+def draw_quiz(level):
+    pool = _load_exercise_bank().get(level, [])
+    if len(pool) < QUIZ_SIZE:
+        raise ValueError(f"Ngân hàng chưa đủ {QUIZ_SIZE} câu cho mức {level}.")
+    return random.sample(pool, QUIZ_SIZE)
+
+
+def generate_exercise(level: str) -> dict[str, Any]:
     """Lấy bài tập ngữ pháp trắc nghiệm theo trình độ CEFR (A1-B2) từ exercises.json."""
     # Bước 1: Chuẩn hóa và kiểm tra trình độ đầu vào (chỉ nhận A1, A2, B1, B2)
     if not isinstance(level, str) or not level.strip():
@@ -332,36 +457,10 @@ def generate_exercise(level: str, count: int = 3) -> dict[str, Any]:
             ),
         }
 
-    # Bước 2: Kiểm tra và chuẩn hóa số lượng câu hỏi `count` (phòng trường hợp model truyền chuỗi "3")
-    if isinstance(count, bool):
-        return {"ok": False, "error": "Tham số count phải là số nguyên dương."}
     try:
-        requested_count = int(count)
-    except (TypeError, ValueError):
-        return {"ok": False, "error": "Tham số count phải là số nguyên dương."}
-
-    if requested_count < 1:
-        return {"ok": False, "error": "Số lượng câu hỏi (count) phải lớn hơn hoặc bằng 1."}
-
-    # Bước 3: Đọc ngân hàng bài tập từ src/data/exercises.json
-    try:
-        bank = _load_exercise_bank()
+        selected = draw_quiz(normalized_level)
     except (OSError, ValueError, KeyError) as error:
-        return {
-            "ok": False,
-            "error": f"Không thể đọc ngân hàng bài tập: {error}",
-        }
-
-    pool = bank.get(normalized_level, [])
-    if not pool:
-        return {
-            "ok": False,
-            "error": f"Hiện chưa có bài tập nào cho trình độ {normalized_level}.",
-        }
-
-    # Bước 4: Chọn ngẫu nhiên tối đa số câu có sẵn trong ngân hàng
-    actual_count = min(requested_count, len(pool))
-    selected = random.sample(pool, actual_count)
+        return {"ok": False, "error": str(error)}
 
     # Bước 5: Đóng gói đề bài gửi cho LLM (QUAN TRỌNG: ẩn answer_index để tránh lộ đáp án!)
     exercises = []
@@ -836,7 +935,7 @@ TOOL_SCHEMAS: list[dict[str, Any]] = [
         "function": {
             "name": "generate_exercise",
             "description": (
-                "Lấy bài tập ngữ pháp trắc nghiệm từ ngân hàng câu hỏi theo trình độ CEFR "
+                "Lấy 10 câu bài tập ngữ pháp trắc nghiệm từ ngân hàng câu hỏi theo trình độ CEFR "
                 "(A1, A2, B1, B2). Nếu người học yêu cầu bài tập 'phù hợp với trình độ của tôi' "
                 "mà chưa nêu trình độ, hãy gọi get_user_level trước rồi truyền trình độ đó vào đây. "
                 "Khi hiển thị cho người học, giữ kèm mã exercise_id và các lựa chọn A/B/C, "
@@ -849,10 +948,6 @@ TOOL_SCHEMAS: list[dict[str, Any]] = [
                         "type": "string",
                         "enum": ["A1", "A2", "B1", "B2"],
                         "description": "Trình độ CEFR của bài tập cần lấy (A1, A2, B1 hoặc B2).",
-                    },
-                    "count": {
-                        "type": "integer",
-                        "description": "Số lượng câu hỏi cần lấy (mặc định 3, tối đa 6).",
                     },
                 },
                 "required": ["level"],
