@@ -17,7 +17,7 @@ from google.api_core.exceptions import GoogleAPIError
 from firebase_admin.exceptions import FirebaseError
 from datetime import timedelta
 from pathlib import Path
-from tools import VALID_LEVELS, draw_quiz
+from tools import VALID_LEVELS, draw_quiz, submit_practice_quiz
 from placement_model import predict_text_difficulty, word_features
 import time
 
@@ -27,6 +27,7 @@ app = Flask(__name__)
 
 # Thời hạn đăng nhập
 SESSION_DURATION = timedelta(days=5)
+CLOCK_SKEW_SECONDS = 5
 
 
 # ================= KIỂM TRA NGUỒN YÊU CẦU =================
@@ -49,7 +50,8 @@ def get_current_user():
 
         user = auth.verify_session_cookie(
             session_cookie,
-            check_revoked=True
+            check_revoked=True,
+            clock_skew_seconds=CLOCK_SKEW_SECONDS,
         )
 
         return user
@@ -121,7 +123,8 @@ def session_login():
         # Xác minh ID Token
         claims = auth.verify_id_token(
             id_token,
-            check_revoked=True
+            check_revoked=True,
+            clock_skew_seconds=CLOCK_SKEW_SECONDS,
         )
 
         # Chỉ chấp nhận đăng nhập gần đây
@@ -360,6 +363,20 @@ def assign_exercise():
     return jsonify(reply=f"Bài tập {level} · Chọn một đáp án cho mỗi câu.", questions=questions)
 
 
+@app.post("/api/chat/exercise/submit")
+def submit_chat_exercise():
+    if not same_origin():
+        return jsonify(error="Invalid origin"), 403
+    user = get_current_user()
+    if not user:
+        return jsonify(error="Bạn cần đăng nhập."), 401
+    data = request.get_json(silent=True)
+    if not isinstance(data, dict):
+        return jsonify(error="Bài nộp không hợp lệ."), 400
+    result = submit_practice_quiz(data.get("ids"), data.get("choices"), user)
+    return jsonify(result), (200 if result["ok"] else 503 if result.get("retry") else 400)
+
+
 @app.route("/api/chat", methods=["POST"])
 def chat_api():
     if not same_origin():
@@ -392,6 +409,9 @@ def chat_api():
     except APIError:
         app.logger.exception("Lỗi khi gọi Ollama")
         return jsonify(error="Không nhận được phản hồi từ Ollama"), 502
+
+    if isinstance(reply, dict) and reply.get("video"):
+        return jsonify(reply=reply["reply"], video=reply["video"])
 
     if not reply.strip():
         return jsonify(error="Ollama trả về phản hồi rỗng"), 502

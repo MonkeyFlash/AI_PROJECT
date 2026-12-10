@@ -80,27 +80,39 @@ function renderQuiz(entry, questions) {
     const result = document.createElement("p");
     result.setAttribute("role", "status");
     quiz.append(submit, result);
-    quiz.addEventListener("submit", event => {
-        event.preventDefault();
-        let score = 0;
-        fields.forEach((field, index) => {
-            const { options, answer_index } = questions[index];
-            const correct = Number(field.querySelector(":checked").value) === answer_index;
-            if (correct) score++;
-            const feedback = document.createElement("p");
-            feedback.textContent = correct ? "Đúng!" : "Đáp án đúng: " + options[answer_index];
-            field.append(feedback);
-            field.disabled = true;
-        });
-        result.textContent = `Bạn trả lời đúng ${score}/${questions.length} câu.`;
-        submit.disabled = true;
-    });
-    currentQuiz = () => questions.map((question, i) => {
+    const selections = () => questions.map((question, i) => {
         const selected = fields[i].querySelector(":checked");
         return {
             id: question.exercise_id,
             choice: selected ? String.fromCharCode(65 + Number(selected.value)) : null,
         };
+    });
+    currentQuiz = selections;
+    quiz.addEventListener("submit", async event => {
+        event.preventDefault();
+        if (submit.disabled) return;
+        const answers = selections();
+        submit.disabled = true;
+        fields.forEach(field => { field.disabled = true; });
+        result.textContent = "Đang chấm bài…";
+        try {
+            const response = await fetch(exercise.dataset.submitUrl, {
+                method: "POST", headers: {"Content-Type": "application/json"},
+                body: JSON.stringify({ids: answers.map(a => a.id), choices: answers.map(a => a.choice)}),
+            });
+            if (response.status === 401) {
+                window.location.assign(form.dataset.loginUrl);
+                return;
+            }
+            const data = await response.json();
+            if (!response.ok) throw new Error(data.error);
+            result.style.whiteSpace = "pre-line";
+            result.textContent = data.reply;
+        } catch (error) {
+            result.textContent = error.message || "Chưa chấm được bài. Bạn hãy thử lại.";
+            submit.disabled = false;
+            fields.forEach(field => { field.disabled = false; });
+        }
     });
     entry.append(quiz);
     entry.scrollIntoView({block: "start"});
@@ -176,6 +188,18 @@ form.addEventListener("submit", async (event) => {
             throw new Error("Invalid chat reply");
         }
         const entry = appendMessage("Gia sư AI", data.reply);
+        if (data.video) {
+            const url = new URL(data.video.url);
+            if (url.origin === "https://www.youtube.com" && ["/watch", "/results"].includes(url.pathname)) {
+                const link = document.createElement("a");
+                link.className = "btn btn-purple";
+                link.href = url.href;
+                link.target = "_blank";
+                link.rel = "noopener noreferrer";
+                link.textContent = data.video.label;
+                entry.append(link);
+            }
+        }
         let context = data.reply;
         if (/^Bài tập (A1|A2|B1|B2)\b/.test(data.reply)) currentQuiz = null;
         if (assigning && data.questions) {

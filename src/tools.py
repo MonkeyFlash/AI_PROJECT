@@ -1,4 +1,6 @@
 import json
+from urllib.parse import urlencode
+import hashlib
 import random
 import re
 from pathlib import Path
@@ -241,6 +243,9 @@ def grade_quiz_choices(items, choices, user):
             lines.append(f"Câu {pos + 1}: bạn chọn {choices[pos]}, câu này chỉ có {valid}.")
         lines.append("Bạn chỉ cần gửi lại lựa chọn cho câu cần sửa theo thứ tự trên.")
         return "\n".join(lines)
+    if user and len(items) == QUIZ_SIZE:
+        result = submit_practice_quiz([item["exercise_id"] for item in items], choices, user)
+        return result.get("reply") or result["error"]
     lines = []
     score = 0
     saved = True
@@ -257,6 +262,75 @@ def grade_quiz_choices(items, choices, user):
     if user and not saved:
         lines.append("Một số kết quả chưa được lưu vào lịch sử.")
     return "\n".join(lines)
+
+
+def practice_level_after_quiz(level, score):
+    percent = score * 100 / QUIZ_SIZE
+    index = VALID_LEVELS.index(level)
+    if percent >= LEVEL_UP_ACCURACY:
+        index = min(index + 1, len(VALID_LEVELS) - 1)
+    elif percent <= LEVEL_DOWN_ACCURACY:
+        index = max(index - 1, 0)
+    return VALID_LEVELS[index]
+
+
+def submit_practice_quiz(ids, choices, user=None):
+    """Chấm trọn đề bằng đáp án gốc và ghi lịch sử, mức mới trong một giao dịch."""
+    if not user or not user.get("uid"):
+        return {"ok": False, "error": "Bạn cần đăng nhập để nộp bài."}
+    if (not isinstance(ids, list) or len(ids) != QUIZ_SIZE or not all(isinstance(x, str) for x in ids)
+            or len(set(ids)) != QUIZ_SIZE or not isinstance(choices, list) or len(choices) != QUIZ_SIZE):
+        return {"ok": False, "error": "Hãy nộp đủ 10 câu của cùng một đề."}
+    bank = {q["exercise_id"]: q for pool in _load_exercise_bank().values() for q in pool}
+    items = [bank[key] for key in ids if key in bank]
+    if len(items) != QUIZ_SIZE or len({q["level"] for q in items}) != 1 or invalid_quiz_positions(items, choices):
+        return {"ok": False, "error": "Mã câu, mức hoặc đáp án đã chọn không hợp lệ."}
+
+    uid = user["uid"]
+    quiz_level = items[0]["level"]
+    key = hashlib.sha256("|".join(ids).encode()).hexdigest()
+    level_doc = _user_level_doc(uid)
+    receipt = level_doc.parent.parent.collection("practice_quizzes").document(key)
+    history = _learning_history_collection(uid)
+
+    @firestore.transactional
+    def save(transaction):
+        previous = receipt.get(transaction=transaction)
+        if previous.exists:
+            return previous.to_dict()["result"]
+        profile = level_doc.get(transaction=transaction).to_dict() or {}
+        current = profile.get("level")
+        lines = []
+        score = 0
+        for number, (item, choice) in enumerate(zip(items, choices), 1):
+            answer = item["answer_index"]
+            correct_label = OPTION_LABELS[answer]
+            correct_text = item["options"][answer]
+            correct = choice == correct_label
+            score += int(correct)
+            verdict = "đúng" if correct else f"sai, đáp án đúng là {correct_label}. {correct_text}"
+            lines.append(f"Câu {number}: {choice} — {verdict}.")
+            transaction.set(history.document(f"{key}_{number}"), {
+                "exercise_id": item["exercise_id"], "level": quiz_level, "question": item["question"],
+                "user_label": choice, "user_answer": item["options"][OPTION_LABELS.index(choice)],
+                "correct_label": correct_label, "correct_answer": correct_text,
+                "is_correct": correct, "answered_at": firestore.SERVER_TIMESTAMP,
+            })
+        lines.append(f"Kết quả: {score}/{QUIZ_SIZE} câu đúng.")
+        if current == quiz_level:
+            new = practice_level_after_quiz(current, score)
+            lines.append(f"Mức luyện tập: {current} → {new}." if current != new else f"Giữ mức luyện tập {current}.")
+            transaction.set(level_doc, {"level": new, "previous_level": current,
+                            "updated_reason": "practice_quiz", "updated_at": firestore.SERVER_TIMESTAMP}, merge=True)
+        else:
+            lines.append("Đã lưu bài luyện. Chỉ xét đổi mức khi làm đề ở mức hiện tại.")
+        result = {"ok": True, "reply": "\n".join(lines)}
+        transaction.set(receipt, {"result": result, "graded_at": firestore.SERVER_TIMESTAMP})
+        return result
+    try:
+        return save(_get_firestore_client().transaction())
+    except (GoogleAPIError, FirebaseError, RuntimeError, ValueError):
+        return {"ok": False, "error": "Chưa lưu được bài. Bạn có thể gửi lại.", "retry": True}
 
 
 def _find_exercise_by_id(exercise_id: str) -> dict[str, Any] | None:
@@ -892,7 +966,43 @@ def update_user_level(
 # ================= KHAI BÁO SCHEMA CHO LLM =================
 # Danh sách mô tả tất cả tool theo chuẩn OpenAI Function Calling (Ollama đọc trực tiếp).
 # Khi làm thêm Tool 5 -> Tool 6, chỉ cần thêm 1 mục vào list này.
+def find_lesson_video(topic: str, level: str = "") -> dict:
+    if not isinstance(topic, str) or not topic.strip():
+        return {"ok": False, "error": "Bạn muốn xem video về chủ đề nào?"}
+    topic = " ".join(topic.split())[:180]
+    level = level.upper().strip() if isinstance(level, str) else ""
+    level = level if level in VALID_LEVELS else ""
+    catalog = json.loads(EXERCISES_PATH.with_name("lesson_videos.json").read_text(encoding="utf-8"))
+    for lesson in catalog:
+        if level and level not in lesson["levels"]:
+            continue
+        if not any(alias in topic.casefold() for alias in lesson["topics"]):
+            continue
+        return {"ok": True, "reply": f"{lesson['title']} · {lesson['channel']}",
+                "video": {"url": "https://www.youtube.com/watch?v=" + lesson["id"],
+                          "label": "Xem video trên YouTube"}}
+    query = " ".join(filter(None, ["English lesson", topic, level]))
+    return {"ok": True, "reply": f"Tìm bài học về {topic}" + (f" ở mức {level}." if level else "."),
+            "video": {"url": "https://www.youtube.com/results?" + urlencode({"search_query": query}),
+                      "label": "Tìm video trên YouTube"}}
+
+
 TOOL_SCHEMAS: list[dict[str, Any]] = [
+    {"type": "function", "function": {
+        "name": "submit_practice_quiz",
+        "description": "Chấm và xét mức khi học sinh đã gửi đủ đáp án cho toàn bộ đề 10 câu. Chỉ dùng các đáp án học sinh thực sự nộp.",
+        "parameters": {"type": "object", "properties": {
+            "ids": {"type": "array", "items": {"type": "string"}},
+            "choices": {"type": "array", "items": {"type": "string"}}
+        }, "required": ["ids", "choices"]}
+    }},
+    {"type": "function", "function": {
+        "name": "find_lesson_video",
+        "description": "Tìm video YouTube khi học sinh muốn xem bài học. Dùng chủ đề được hỏi và mức hiện tại hoặc mức học sinh yêu cầu.",
+        "parameters": {"type": "object", "properties": {
+            "topic": {"type": "string"}, "level": {"type": "string", "enum": VALID_LEVELS}
+        }, "required": ["topic"]}
+    }},
     {
         "type": "function",
         "function": {
@@ -1036,6 +1146,8 @@ TOOL_SCHEMAS: list[dict[str, Any]] = [
 # ================= ĐĂNG KÝ & ĐIỀU PHỐI TOOL =================
 # Bảng ánh xạ "tên tool (string)" -> hàm Python thực thi tương ứng.
 TOOL_REGISTRY = {
+    "submit_practice_quiz": submit_practice_quiz,
+    "find_lesson_video": find_lesson_video,
     "predict_level": predict_level,
     "get_user_level": get_user_level,
     "generate_exercise": generate_exercise,
@@ -1046,6 +1158,7 @@ TOOL_REGISTRY = {
 
 # Các tool cần nhận `user` từ phiên đăng nhập backend (LLM không tự truyền uid)
 USER_SCOPED_TOOLS = {
+    "submit_practice_quiz",
     "get_user_level",
     "check_answer",
     "get_learning_history",

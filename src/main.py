@@ -4,9 +4,9 @@ import sys
 from pathlib import Path
 from typing import Any
 
-from openai import OpenAI
+from openai import APIError, OpenAI
 
-from tools import review_current_quiz, merge_quiz_correction, grade_quiz_choices, recent_quiz_items, recent_quiz_answers, TOOL_SCHEMAS, VALID_LEVELS, execute_tool, generate_exercise, get_user_level
+from tools import find_lesson_video, review_current_quiz, merge_quiz_correction, grade_quiz_choices, recent_quiz_items, recent_quiz_answers, TOOL_SCHEMAS, VALID_LEVELS, execute_tool, generate_exercise, get_user_level
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -32,9 +32,9 @@ def load_prompt() -> str:
 def build_system_prompt() -> str:
     """Ghép system prompt gốc với quy tắc trả lời ngắn gọn và quy tắc dùng tool."""
     return load_prompt() + (
-        "\n\nTrả lời thẳng vào câu hỏi trong tối đa 5 câu ngắn, "
-        "kèm một ví dụ nếu cần. Khi người học yêu cầu chi tiết, "
-        "chọn các bước cần thiết cho bài tập."
+        "\n\nTrả lời ngắn gọn bằng tiếng Việt. Khi giải thích cả đề, đi lần lượt "
+        "đến câu cuối. Mỗi câu nêu đáp án và lý do ngữ pháp trong 1–2 câu, "
+        "trừ khi người học yêu cầu phân tích chi tiết hơn."
         "\n\n# QUY TẮC SỬ DỤNG TOOL\n"
         "- Chỉ gọi tool khi yêu cầu của người học thực sự cần công cụ đó "
         "(ví dụ: đánh giá trình độ đoạn văn tiếng Anh, tra cứu/cập nhật trình độ, "
@@ -85,12 +85,42 @@ def format_quiz(quiz):
     return "\n".join(lines)
 
 
+def complete_reply(messages, choice):
+    """Nếu Ollama báo hết token, giữ phần đã viết và xin phần tiếp theo."""
+    reply = (choice.message.content or "").strip()
+    for _ in range(2):
+        if choice.finish_reason != "length":
+            return reply
+        followup = [
+            *messages,
+            {"role": "assistant", "content": reply},
+            {"role": "user", "content": "Viết tiếp đúng chỗ vừa dừng đến hết yêu cầu ban đầu. "
+                                        "Không lặp phần đã giải thích."},
+        ]
+        try:
+            response = client.with_options(max_retries=0).chat.completions.create(
+                model=MODEL, reasoning_effort="none", max_tokens=1024,
+                timeout=90.0, messages=followup,
+            )
+        except APIError:
+            break
+        choice = response.choices[0]
+        continuation = (choice.message.content or "").strip()
+        if not continuation or reply.endswith(continuation):
+            break
+        reply += "\n" + continuation
+    else:
+        if choice.finish_reason != "length":
+            return reply
+    return reply + "\n\nPhần giải thích còn tiếp. Bạn có thể nhắn “tiếp tục”."
+
+
 def run_agent_loop(
     messages: list[dict[str, Any]],
     user: dict[str, Any] | None = None,
     max_steps: int = MAX_TOOL_STEPS,
     verbose: bool = True,
-) -> str:
+) -> str | dict:
     """Vòng lặp Agent dùng chung cho mọi tool đã đăng ký trong tools.py.
 
     Luồng tổng quát:
@@ -118,7 +148,7 @@ def run_agent_loop(
         # BƯỚC 3 (ĐIỀU KIỆN DỪNG): Nếu LLM không yêu cầu gọi tool nào
         # -> đã có câu trả lời cuối cùng cho người dùng, thoát vòng lặp ngay
         if not tool_calls:
-            return (assistant_msg.content or "").strip()
+            return complete_reply(messages, response.choices[0])
 
         # BƯỚC 4: Nếu LLM có yêu cầu gọi tool, phải lưu lại chính message assistant đó
         # vào danh sách `messages` (bắt buộc theo chuẩn OpenAI trước khi thêm role="tool")
@@ -159,6 +189,10 @@ def run_agent_loop(
             if verbose:
                 print(f"[Agent step {step}] {tool_name}({args}) -> {tool_output}")
 
+            if tool_name == "find_lesson_video":
+                video = json.loads(tool_output)
+                if video.get("ok"):
+                    return video
             if tool_name == "generate_exercise":
                 quiz = json.loads(tool_output)
                 if quiz.get("ok"):
@@ -183,7 +217,7 @@ def run_agent_loop(
         timeout=90.0,
         messages=messages,
     )
-    return (final_response.choices[0].message.content or "").strip()
+    return complete_reply(messages, final_response.choices[0])
 
 
 # ================= HÀM CHAT CHÍNH =================
@@ -193,7 +227,7 @@ def chat(
     user: dict[str, Any] | None = None,
     history: list[dict[str, Any]] | None = None,
     quiz_selections=None,
-) -> str:
+) -> str | dict:
     """Điểm vào chính cho cả Terminal và Flask (/api/chat)."""
     # Bước 1: Tạo danh sách messages bắt đầu bằng system prompt
     messages: list[dict[str, Any]] = [
@@ -240,6 +274,13 @@ def chat(
         # Mỗi request web là một lượt mới. Đọc mức của chính tài khoản đang chat.
         profile = get_user_level(user)
         level = profile.get("level")
+        video_request = re.fullmatch(
+            r"(?:(?:tôi|mình|tớ|em|t) )?(?:(?:muốn xem|xem|tìm|cho mình xem|cho em xem) )"
+            r"(?:video|clip)(?: youtube)?(?: về)? (.+)", command)
+        if video_request:
+            topic = video_request.group(1)
+            requested_level = re.search(r"\b(a1|a2|b1|b2)\b", topic)
+            return find_lesson_video(topic, requested_level.group() if requested_level else level)
         if command in {"giao bài tập", "cho mình bài tập", "cho tôi bài tập", "giao bài tập cho mình"}:
             if not profile.get("ok"):
                 return "Chưa đọc được mức luyện tập. Bạn hãy thử lại."
