@@ -383,8 +383,16 @@ def chat_api():
 
     return jsonify(reply=reply)
 
+@app.route("/hehe")
+def hehe():
+    return "hello";
 # ================= RUN APP =================
 
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(debug=True, host="192.168.0.13")
+
+
+
+# đổi server localhost(127.0.0.x) thành địa chỉ nội bộ (192.168.1.x) --> tất cả các máy khác trong mạng nội bộ đều có thể vào được
+# if __name__=="__main__":
