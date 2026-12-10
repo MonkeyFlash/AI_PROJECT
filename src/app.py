@@ -363,7 +363,8 @@ def chat_api():
     if not same_origin():
         return jsonify(error="Invalid origin"), 403
 
-    if not get_current_user():
+    user = get_current_user()
+    if not user:
         return jsonify(error="Vui lòng đăng nhập lại"), 401
 
     data = request.get_json(silent=True)
@@ -373,7 +374,7 @@ def chat_api():
         return jsonify(error="Vui lòng nhập tin nhắn"), 400
 
     try:
-        reply = tutor_chat(message.strip())
+        reply = tutor_chat(message.strip(), user=user)
     except APIError:
         app.logger.exception("Lỗi khi gọi Ollama")
         return jsonify(error="Không nhận được phản hồi từ Ollama"), 502
@@ -383,16 +384,9 @@ def chat_api():
 
     return jsonify(reply=reply)
 
-@app.route("/hehe")
-def hehe():
-    return "hello";
 # ================= RUN APP =================
 
 
 if __name__ == "__main__":
-    app.run(debug=True, host="192.168.0.13")
+    app.run(debug=True)
 
-
-
-# đổi server localhost(127.0.0.x) thành địa chỉ nội bộ (192.168.1.x) --> tất cả các máy khác trong mạng nội bộ đều có thể vào được
-# if __name__=="__main__":
