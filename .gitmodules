@@ -1,0 +1,3 @@
+[submodule "CEFR-SP"]
+	path = ml/data/CEFR-SP
+	url = https://github.com/yukiar/CEFR-SP.git
