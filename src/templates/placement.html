@@ -37,7 +37,7 @@
             {# Gửi mã đề để Flask tìm lại đúng câu hỏi khi nhận bài. #}
             <input type="hidden" name="prompt_id" value="{{ prompt.id }}">
             <label for="answer-text">Câu trả lời của bạn</label>
-            <p id="answer-hint">Viết ít nhất 20 từ. Tối đa 2.000 ký tự.</p>
+            <p id="answer-hint">Viết bằng tiếng Anh có nghĩa, ít nhất 20 từ và tối đa 2.000 ký tự.</p>
             {% if error %}<p class="placement-error" role="alert">{{ error }}</p>{% endif %}
             <textarea id="answer-text" name="answer_text" rows="8" lang="en"
                       maxlength="2000" required aria-describedby="answer-hint">{{ answer_text }}</textarea>

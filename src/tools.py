@@ -11,11 +11,13 @@ from firebase_admin import firestore
 from firebase_admin.exceptions import FirebaseError
 from google.api_core.exceptions import GoogleAPIError
 
-from placement_model import predict_text_difficulty, word_features
-
-# Ngưỡng độ dài đoạn văn giống với màn hình kiểm tra đầu vào (/placement trong app.py)
-MIN_WORDS = 20
-MAX_CHARS = 2000
+from placement_model import (
+    MAX_CHARS,
+    MIN_WORDS,
+    predict_text_difficulty,
+    validate_placement_text,
+    word_features,
+)
 
 # Đường dẫn ngân hàng bài tập và danh sách trình độ hợp lệ
 EXERCISES_PATH = Path(__file__).parent / "data" / "exercises.json"
@@ -409,29 +411,26 @@ def _resolve_answer_index(user_answer: Any, options: list[str]) -> int | None:
 
 def predict_level(text: str) -> dict[str, Any]:
     """Dự đoán trình độ CEFR (A1-B2) từ đoạn văn tiếng Anh bằng mô hình ML."""
-    # Bước 1: Kiểm tra đầu vào không rỗng và đúng kiểu chuỗi
-    if not isinstance(text, str) or not text.strip():
+    # Bước 1: Kiểm tra đầy đủ đầu vào (độ dài, tiếng Anh, từ có nghĩa) qua Rule + Ollama
+    cleaned = text.strip() if isinstance(text, str) else ""
+    word_count = word_features(cleaned)[0] if cleaned else 0
+    try:
+        cleaned = validate_placement_text(text)
+    except ValueError as error:
         return {
             "ok": False,
-            "error": "Văn bản đầu vào đang rỗng. Hãy nhập một đoạn tiếng Anh.",
-        }
-
-    # Bước 2: Làm sạch khoảng trắng và đếm số từ tiếng Anh bằng word_features()
-    cleaned = text.strip()
-    word_count = word_features(cleaned)[0]
-
-    # Bước 3: Kiểm tra độ dài hợp lệ (tối thiểu 20 từ, tối đa 2.000 ký tự)
-    if word_count < MIN_WORDS or len(cleaned) > MAX_CHARS:
-        return {
-            "ok": False,
-            "error": (
-                f"Đoạn văn cần tối thiểu {MIN_WORDS} từ tiếng Anh và tối đa {MAX_CHARS} ký tự "
-                f"(hiện tại: {word_count} từ, {len(cleaned)} ký tự)."
-            ),
+            "error": str(error),
             "word_count": word_count,
         }
+    except RuntimeError as error:
+        return {
+            "ok": False,
+            "error": f"Không thể kiểm tra nội dung bài viết lúc này: {error}",
+        }
 
-    # Bước 4: Gọi mô hình ML (bge-m3 embedding + Logistic Regression CEFR-SP)
+    word_count = word_features(cleaned)[0]
+
+    # Bước 2: Gọi mô hình ML (bge-m3 embedding + Logistic Regression CEFR-SP)
     # Bắt lỗi để trả về JSON an toàn cho LLM, tránh làm sập vòng lặp Agent
     try:
         level = predict_text_difficulty(cleaned)
@@ -443,7 +442,7 @@ def predict_level(text: str) -> dict[str, Any]:
             "error": f"Không thể chạy mô hình dự đoán trình độ lúc này: {error}",
         }
 
-    # Bước 5: Trả kết quả chuẩn hóa để LLM đọc và phản hồi cho người học
+    # Bước 3: Trả kết quả chuẩn hóa để LLM đọc và phản hồi cho người học
     return {
         "ok": True,
         "level": level,

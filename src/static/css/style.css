@@ -362,6 +362,7 @@ button {
 }
 
 .btn-purple {
+    margin: 5px;
     background-color: var(--purple);
 }
 

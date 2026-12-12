@@ -18,7 +18,7 @@ from firebase_admin.exceptions import FirebaseError
 from datetime import timedelta
 from pathlib import Path
 from tools import VALID_LEVELS, draw_quiz, submit_practice_quiz
-from placement_model import predict_text_difficulty, word_features
+from placement_model import predict_text_difficulty, validate_placement_text
 import time
 
 
@@ -272,29 +272,29 @@ def placement():
             return "Invalid writing prompt", 400
 
         answer_text = request.form.get("answer_text", "").strip()
-        if len(answer_text) > 2000 or word_features(answer_text)[0] < 20:
-            error = "Vui lòng viết ít nhất 20 từ và tối đa 2.000 ký tự."
+        try:
+            # Kiểm tra đầu vào (Rule + Ollama) trước khi đưa sang mô hình dự đoán CEFR.
+            cleaned_answer = validate_placement_text(answer_text)
+            predicted_level = predict_text_difficulty(cleaned_answer)
+        except ValueError as validation_error:
+            error = str(validation_error)
             status = 400
+        except RuntimeError:
+            app.logger.exception("Không thể chấm bài kiểm tra đầu vào")
+            error = "Chưa thể chấm bài lúc này. Bài viết vẫn ở bên dưới để bạn thử lại."
+            status = 503
         else:
-            # Chỉ gửi bài viết hợp lệ sang mô hình. Giữ lại bài nếu chấm gặp lỗi.
+            reviewed = True
             try:
-                predicted_level = predict_text_difficulty(answer_text)
-            except RuntimeError:
-                app.logger.exception("Không thể chấm bài kiểm tra đầu vào")
-                error = "Chưa thể chấm bài lúc này. Bài viết vẫn ở bên dưới để bạn thử lại."
+                placement_result_doc(user).set({
+                    "level": predicted_level,
+                    "updated_at": firestore.SERVER_TIMESTAMP,
+                }, retry=None, timeout=5)
+            except (GoogleAPIError, FirebaseError):
+                app.logger.exception("Không lưu được kết quả đầu vào")
+                reviewed = False
+                error = f"Độ khó văn bản dự đoán: {predicted_level}. Chưa lưu được kết quả. Bạn có thể nộp lại."
                 status = 503
-            else:
-                reviewed = True
-                try:
-                    placement_result_doc(user).set({
-                        "level": predicted_level,
-                        "updated_at": firestore.SERVER_TIMESTAMP,
-                    }, retry=None, timeout=5)
-                except (GoogleAPIError, FirebaseError):
-                    app.logger.exception("Không lưu được kết quả đầu vào")
-                    reviewed = False
-                    error = f"Độ khó văn bản dự đoán: {predicted_level}. Chưa lưu được kết quả. Bạn có thể nộp lại."
-                    status = 503
 
     response = make_response(render_template(
         "placement.html", user=user, prompt=prompt,

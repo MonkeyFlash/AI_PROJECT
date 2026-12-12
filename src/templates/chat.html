@@ -53,7 +53,7 @@
                 <div id="chat-messages" class="chat-messages" role="log" aria-label="Tin nhắn trò chuyện" tabindex="0">
                     <div class="chat-message">
                         <strong>Gia sư AI</strong>
-                        <p>Chào bạn! {% if result and result.level %}Văn bản bạn nộp gần nhất có độ khó dự đoán là <strong>{{ result.level }}</strong>. {% endif %}Bạn muốn hỏi về ngữ pháp, sửa một câu tiếng Anh hay luyện hội thoại?</p>
+                        <p>Chào bạn! {% if result and result.level %}Văn bản bạn nộp gần nhất có độ khó dự đoán là <b>{{ result.level }}</b>. <br>{% endif %}Bạn muốn hỏi về ngữ pháp, sửa một câu tiếng Anh hay luyện hội thoại?</p>
                     </div>
                 </div>
                 <form id="chat-form" class="chat-form" action="/api/chat" method="post" data-login-url="{{ url_for('login') }}">
@@ -61,12 +61,10 @@
                     <p id="chat-error" role="alert"></p>
                     <label for="chat-input">Tin nhắn</label>
                     <div class="chat-composer">
-                        <textarea id="chat-input" name="message" rows="2" required
-                                  placeholder="Nhập câu hỏi của bạn…" aria-describedby="chat-hint"></textarea>
+                        <textarea id="chat-input" name="message" rows="2" required placeholder="Nhập câu hỏi của bạn…" aria-describedby="chat-hint"></textarea>
                         <button id="chat-send" type="submit" class="btn btn-blue">Gửi</button>
                     </div>
-                    <button id="chat-exercise" type="submit" formnovalidate class="btn btn-purple"
-                            data-url="{{ url_for('assign_exercise') }}" data-submit-url="{{ url_for('submit_chat_exercise') }}" data-placement="{{ url_for('placement') }}">Giao bài tập</button>
+                    <button id="chat-exercise" type="submit" formnovalidate class="btn btn-purple" data-url="{{ url_for('assign_exercise') }}" data-submit-url="{{ url_for('submit_chat_exercise') }}" data-placement="{{ url_for('placement') }}">Giao bài tập</button>
                     <p id="chat-hint">Enter để gửi · Shift + Enter để xuống dòng</p>
                 </form>
             </section>
