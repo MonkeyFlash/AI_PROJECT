@@ -14,7 +14,7 @@ Mỗi dòng có ba cột cách nhau bằng tab. Cột đầu là câu tiếng An
 
 ## 4. Train mô hình dùng embedding
 
-`model.fit(X_train, y_train)` học trọng số từ 2.749 câu train. Con số 133 trong comment là của bộ dữ liệu cũ. Logistic Regression đa lớp học một hàng trọng số cho mỗi mức, nên `coef_.shape` là `(4, 1024)`. `predict()` dùng các trọng số đó để chọn nhãn.
+`model.fit(X_train, y_train)` học trọng số từ 2.749 câu train. Logistic Regression đa lớp học một hàng trọng số cho mỗi mức, nên `coef_.shape` là `(4, 1024)`.
 
 ## 5. Chọn cấu hình bằng validation
 

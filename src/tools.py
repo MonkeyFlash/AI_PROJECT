@@ -407,7 +407,7 @@ def _resolve_answer_index(user_answer: Any, options: list[str]) -> int | None:
     return None
 
 
-# ================= TOOL 1: PREDICT_LEVEL =================
+# ================= TOOL : PREDICT_LEVEL =================
 
 def predict_level(text: str) -> dict[str, Any]:
     """Dự đoán trình độ CEFR (A1-B2) từ đoạn văn tiếng Anh bằng mô hình ML."""
@@ -450,7 +450,7 @@ def predict_level(text: str) -> dict[str, Any]:
     }
 
 
-# ================= TOOL 2: GET_USER_LEVEL =================
+# ================= TOOL : GET_USER_LEVEL =================
 
 def get_user_level(user: dict[str, Any] | None = None) -> dict[str, Any]:
     """Lấy trình độ CEFR hiện tại của người học đang đăng nhập từ Firestore."""
@@ -499,7 +499,7 @@ def get_user_level(user: dict[str, Any] | None = None) -> dict[str, Any]:
     }
 
 
-# ================= TOOL 3: GENERATE_EXERCISE =================
+# ================= TOOL : GENERATE_EXERCISE =================
 
 QUIZ_SIZE = 10
 
@@ -558,7 +558,7 @@ def generate_exercise(level: str) -> dict[str, Any]:
     }
 
 
-# ================= TOOL 4: CHECK_ANSWER =================
+# ================= TOOL : CHECK_ANSWER =================
 
 def check_answer(
     exercise_id: str,
@@ -649,7 +649,7 @@ def check_answer(
     return result
 
 
-# ================= TOOL 5: GET_LEARNING_HISTORY =================
+# ================= TOOL : GET_LEARNING_HISTORY =================
 
 def get_learning_history(
     limit: int = 10,
@@ -742,7 +742,7 @@ def get_learning_history(
     }
 
 
-# ================= TOOL 6: UPDATE_USER_LEVEL =================
+# ================= TOOL : UPDATE_USER_LEVEL =================
 
 def update_user_level(
     initial_level: str | None = None,
@@ -962,9 +962,7 @@ def update_user_level(
     }
 
 
-# ================= KHAI BÁO SCHEMA CHO LLM =================
-# Danh sách mô tả tất cả tool theo chuẩn OpenAI Function Calling (Ollama đọc trực tiếp).
-# Khi làm thêm Tool 5 -> Tool 6, chỉ cần thêm 1 mục vào list này.
+# Tool  lấy video theo chủ đề
 def find_lesson_video(topic: str, level: str = "") -> dict:
     if not isinstance(topic, str) or not topic.strip():
         return {"ok": False, "error": "Bạn muốn xem video về chủ đề nào?"}

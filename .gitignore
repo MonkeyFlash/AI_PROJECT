@@ -5,6 +5,8 @@
 serviceAccountKey.json
 **/serviceAccountKey.json
 *firebase-adminsdk*.json
+*-firebase-*.json
+google-credentials*.json
 *.pem
 *.key
 
@@ -46,21 +48,36 @@ htmlcov/
 # Jupyter Notebook
 .ipynb_checkpoints/
 
+# ML artifacts & caches
+ml/data/*embeddings*.json
+*.joblib
+!ml/models/cefr_sp_logistic.joblib
+*.pkl
+*.npy
+*.npz
+*.parquet
+
 # Logs & temporary files
 *.log
 logs/
 tmp/
 temp/
 
-# macOS
+# macOS & Windows
 .DS_Store
 .AppleDouble
 .LSOverride
 ._*
+Thumbs.db
+Desktop.ini
 
-# IDEs & Editors
+# IDEs, Editors & Local Tool Runtime
 .vscode/
 .idea/
+.cursor/
+.claude/
+.gemini/
+.github/modernize/
 *.swp
 *.swo
 *~
